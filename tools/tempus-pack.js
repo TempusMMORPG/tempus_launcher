@@ -268,7 +268,8 @@ async function build(){
         const id = `tempus.${clean(mod.source)}:${clean(r.name)}:${clean(r.version)}@jar`
         if(seen.has(id)) throw new Error(`Two mods resolve to the same thing: ${id}`)
         seen.add(id)
-        const module = { id, name: mod.name || r.name, type: 'FabricMod', artifact: await artifact(r.url, r.localFile) }
+        const known = mod.md5 && mod.size ? { size: mod.size, MD5: mod.md5, url: r.url } : null
+        const module = { id, name: mod.name || r.name, type: 'FabricMod', artifact: known || await artifact(r.url, r.localFile) }
         if(mod.optional) module.required = { value: false, def: mod.enabledByDefault !== false }
         modules.push(module)
     }
@@ -353,8 +354,12 @@ async function importInstance(folder){
         const version = known[sha1]
         if(version){
             const file = version.files.find(f => f.hashes.sha1 === sha1) || version.files[0]
+            // The jar on disk is the very file Modrinth serves (same hash), so its size and MD5 are taken from
+            // it here and "build" does not have to download the whole pack again.
+            const local = path.join(folder, 'mods', jar)
             mods.push({ source: 'modrinth', project: slugs[version.project_id] || version.project_id, version: version.id,
-                versionNumber: version.version_number, file: file.filename, url: file.url })
+                versionNumber: version.version_number, file: file.filename, url: file.url,
+                size: fs.statSync(local).size, md5: hashFile(local, 'md5') })
         } else {
             const target = path.join('bundled', 'mods', jar)
             fs.mkdirSync(path.join(DIR, 'bundled', 'mods'), { recursive: true })
@@ -429,6 +434,8 @@ async function update(names){
         if(latest.version !== mod.version){
             console.log(`  ${mod.project}: ${mod.versionNumber || mod.version} -> ${latest.versionNumber}`)
             Object.assign(mod, latest)
+            delete mod.size
+            delete mod.md5
             changed++
         }
     }

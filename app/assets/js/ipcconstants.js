@@ -2,7 +2,7 @@
 // REPLACE THIS CLIENT ID WITH YOUR APPLICATION ID.
 // SEE https://github.com/dscalzi/HeliosLauncher/blob/master/docs/MicrosoftAuth.md
 // The Tempus Launcher's own Azure application (see docs/TempusSetup.md). A client ID is public, not a secret.
-exports.AZURE_CLIENT_ID = 'f410b557-50a6-4cd4-b192-70749a6eb3fc'
+exports.AZURE_CLIENT_ID = '03603ebe-c29e-4781-b4e7-4d108b1d5bf1'
 // SEE NOTE ABOVE.
 
 
