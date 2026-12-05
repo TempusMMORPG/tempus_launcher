@@ -1,0 +1,347 @@
+/*
+ * Tempus look for the launcher: the Tempus UI mod's style.
+ * Light panels with a thick dark outline, a large radius on the top-left and bottom-right corners and a small
+ * one on the other two, a blue accent, Noto Sans. Loaded after launcher.css and only overrides it.
+ */
+:root {
+    --t-panel: #FDFDFD;
+    --t-panel-sub: #E0E0E0;
+    --t-ink: #1A1A1A;
+    --t-ink-soft: rgba(26, 26, 26, 0.6);
+    --t-border: #1A1A1A;
+    --t-accent: #00A2E8;
+    --t-accent-2: #FF1C1C;
+    --t-ok: #4CAF50;
+    --t-cut: 28px 5px 28px 5px;
+    --t-cut-small: 16px 4px 16px 4px;
+    --t-shadow: 6px 6px 0 rgba(0, 0, 0, 0.10);
+}
+
+body, button, input, select, textarea {
+    font-family: 'Tempus', 'Noto Sans', sans-serif !important;
+}
+body {
+    background-color: #EAF1F8 !important;
+}
+#main {
+    background: none !important;
+}
+
+/* ---- window bar ---- */
+#frameBar {
+    background: var(--t-panel) !important;
+    border-bottom: 3px solid var(--t-border);
+    box-sizing: border-box;
+}
+#frameTitleText {
+    color: var(--t-accent) !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-family: 'Tempus', sans-serif !important;
+}
+.frameButton svg path, .frameButton svg rect, .frameButton svg line, .frameButton svg polygon { stroke: var(--t-ink) !important; }
+.frameButton:hover, .frameButton:focus { background: var(--t-panel-sub) !important; }
+#frameButton_close:hover { background: var(--t-accent-2) !important; }
+
+/* ---- shared pieces ---- */
+.t-panel {
+    background: var(--t-panel);
+    border: 4px solid var(--t-border);
+    border-radius: var(--t-cut);
+    box-shadow: var(--t-shadow);
+}
+
+/* ---- home ---- */
+#landingContainer, #landingContainer span, #landingContainer div, #landingContainer button {
+    color: var(--t-ink);
+    text-shadow: none !important;
+}
+#landingContainer > #upper > #left { align-items: flex-start !important; padding-top: 34px; box-sizing: border-box; }
+html, body { overflow: hidden; }
+#image_seal_container { border: none !important; box-shadow: none !important; background: none !important; }
+#image_seal {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    height: 86px !important;
+    width: 86px !important;
+}
+
+/* the player's character */
+#landingContainer > #upper > #content {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+#tempusCharacter {
+    position: relative;
+    width: 300px;
+    height: 100%;
+    max-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+#tempusCharacter canvas { cursor: grab; outline: none; }
+#tempusCharacter canvas:active { cursor: grabbing; }
+#tempusCharacterStill { height: 92%; image-rendering: pixelated; display: none; border: none; }
+#tempusCharacterShadow {
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    width: 150px;
+    height: 18px;
+    margin-left: -75px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.14);
+    z-index: -1;
+}
+
+/* account card */
+#landingContainer > #upper > #right { padding-top: 34px; box-sizing: border-box; }
+#user_content {
+    background: var(--t-panel);
+    border: 4px solid var(--t-border);
+    border-radius: var(--t-cut);
+    box-shadow: var(--t-shadow);
+    padding: 8px 10px 8px 22px;
+    display: flex;
+    align-items: center;
+}
+#user_text {
+    color: var(--t-ink) !important;
+    font-weight: 700;
+    font-size: 15px !important;
+    letter-spacing: 0.5px;
+}
+#avatarContainer {
+    border: 3px solid var(--t-border) !important;
+    box-shadow: none !important;
+    background-color: var(--t-panel-sub) !important;
+    background-size: 150% !important;
+    background-position: center 12% !important;
+    height: 54px !important;
+    width: 54px !important;
+    border-radius: 12px 3px 12px 3px !important;
+}
+#avatarOverlay { border-radius: 9px 2px 9px 2px !important; font-weight: 700; }
+
+/* settings and links */
+#mediaContent { margin-top: 18px; }
+.mediaSVG { fill: var(--t-ink) !important; }
+.mediaSVG:hover, .mediaURL:focus .mediaSVG, .mediaButton:focus .mediaSVG, .mediaButton:hover .mediaSVG { fill: var(--t-accent) !important; }
+#instagramURL:hover #instagramSVG { fill: var(--t-accent) !important; }
+.mediaDivider { background: var(--t-ink) !important; }
+#settingsTooltip, #updateAvailableTooltip, #mojangStatusTooltip {
+    background: var(--t-ink) !important;
+    color: var(--t-panel) !important;
+    border-radius: 8px 2px 8px 2px;
+}
+#mojangStatusTooltip * { color: var(--t-panel) !important; }
+
+/* bottom bar */
+#landingContainer > #lower {
+    background: var(--t-panel);
+    border-top: 4px solid var(--t-border);
+    box-sizing: border-box;
+}
+.bot_label { color: var(--t-ink) !important; font-weight: 700; }
+#player_count { color: var(--t-ink-soft) !important; font-weight: 600; }
+.bot_divider { background: var(--t-ink) !important; opacity: 0.25; }
+#newsButtonText { color: var(--t-ink) !important; font-weight: 700; }
+#newsButtonSVG .arrowLine { stroke: var(--t-ink) !important; }
+#newsButton:hover #newsButtonText, #newsButton:focus #newsButtonText { color: var(--t-accent) !important; text-shadow: none !important; }
+
+#launch_button {
+    background: var(--t-accent) !important;
+    color: #FFFFFF !important;
+    border: 4px solid var(--t-border) !important;
+    border-radius: var(--t-cut-small) !important;
+    padding: 3px 30px !important;
+    font-family: 'Tempus', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 19px !important;
+    letter-spacing: 3px !important;
+    text-shadow: none !important;
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.14);
+    transition: transform 0.08s ease, background 0.15s ease;
+}
+#launch_button:hover, #launch_button:focus { background: #25B4F2 !important; transform: translate(-1px, -1px); }
+#launch_button:active { transform: translate(2px, 2px); box-shadow: none; }
+#launch_button:disabled { background: var(--t-panel-sub) !important; color: var(--t-ink-soft) !important; }
+#server_selection_button {
+    color: var(--t-ink) !important;
+    font-weight: 600 !important;
+    border-radius: 8px 2px 8px 2px;
+    padding: 4px 8px !important;
+}
+#server_selection_button:hover, #server_selection_button:focus { color: var(--t-accent) !important; text-shadow: none !important; }
+#launch_content > .bot_divider, #landingContainer > #lower > #right .bot_divider { background: var(--t-ink) !important; }
+#launch_details_text, #launch_progress_label { color: var(--t-ink) !important; font-weight: 600; }
+#launch_progress { border: 2px solid var(--t-border); border-radius: 6px; height: 8px; background: var(--t-panel-sub); }
+#launch_progress::-webkit-progress-bar { background: var(--t-panel-sub); border-radius: 4px; }
+#launch_progress::-webkit-progress-value { background: var(--t-accent); border-radius: 4px; }
+
+/* news */
+#newsContent, #newsContainer { color: var(--t-ink); }
+#newsContent {
+    background: var(--t-panel) !important;
+    border-top: 4px solid var(--t-border);
+}
+#newsContent *, #newsArticleTitle, #newsArticleAuthor, #newsArticleDate, #newsArticleComments { color: var(--t-ink) !important; }
+#newsArticleTitle { color: var(--t-accent) !important; font-weight: 700; }
+#newsArticleContentScrollable a { color: var(--t-accent) !important; }
+
+/* ---- welcome, sign in ---- */
+#welcomeContainer, #loginContainer, #loginOptionsContainer, #waitingContainer {
+    background: none !important;
+}
+#welcomeContent, #loginContent, #loginOptionsContent, #waitingContent {
+    background: var(--t-panel);
+    border: 4px solid var(--t-border);
+    border-radius: 40px 6px 40px 6px;
+    box-shadow: var(--t-shadow);
+    padding: 34px 54px !important;
+}
+#welcomeContent *, #loginContent *, #loginOptionsContent *, #waitingContent * {
+    color: var(--t-ink);
+    text-shadow: none !important;
+}
+#welcomeImageSeal, #loginImageSeal { border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+#welcomeHeader, #loginSubheader, .loginOptionsMainContent h2, #loginOptionsContent h1 {
+    font-family: 'Tempus', sans-serif !important;
+    font-weight: 700 !important;
+    color: var(--t-accent) !important;
+    letter-spacing: 2px;
+}
+#welcomeButton, #loginButton, .loginOptionButton, #loginOptionCancelButton, #loginCancelButton {
+    background: var(--t-panel) !important;
+    border: 3px solid var(--t-border) !important;
+    border-radius: var(--t-cut-small) !important;
+    color: var(--t-ink) !important;
+    font-weight: 700 !important;
+    padding: 8px 22px !important;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+#welcomeButton:hover, #loginButton:hover:not(:disabled), .loginOptionButton:hover, #welcomeButton:focus, .loginOptionButton:focus {
+    background: var(--t-accent) !important;
+    color: #FFFFFF !important;
+    text-shadow: none !important;
+}
+#welcomeButton:hover *, .loginOptionButton:hover *, #loginButton:hover:not(:disabled) * { color: #FFFFFF !important; }
+#welcomeSVG, #loginSVG { stroke: var(--t-ink) !important; fill: var(--t-ink); }
+/* Mojang accounts no longer exist; only Microsoft sign-in is offered. */
+#loginOptionMojang { display: none !important; }
+.loginFieldContainer input, #loginUsername, #loginPassword {
+    color: var(--t-ink) !important;
+    border-color: var(--t-ink) !important;
+    font-weight: 600;
+}
+.loginFieldContainer input::placeholder { color: var(--t-ink-soft) !important; }
+.loginErrorSpan { color: var(--t-accent-2) !important; }
+#loginDisclaimer span, #loginRegisterSpan a, .loginSpanDim { color: var(--t-ink-soft) !important; }
+#loginOptions a, #loginOptions span, #loginRegisterSpan a:hover { color: var(--t-accent) !important; }
+
+/* ---- pop-up boxes ---- */
+#overlayContainer { background: rgba(0, 0, 0, 0.55) !important; }
+#overlayContent, #serverSelectContent, #accountSelectContent {
+    background: var(--t-panel) !important;
+    border: 4px solid var(--t-border) !important;
+    border-radius: 34px 6px 34px 6px !important;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.25) !important;
+    padding: 22px 26px !important;
+}
+#overlayContent *, #serverSelectContent *, #accountSelectContent * { color: var(--t-ink); text-shadow: none !important; }
+#overlayTitle, #serverSelectHeader, #accountSelectHeader { color: var(--t-accent) !important; font-weight: 700 !important; letter-spacing: 1px; }
+#overlayAcknowledge, #serverSelectConfirm, #accountSelectConfirm {
+    background: var(--t-accent) !important;
+    border: 3px solid var(--t-border) !important;
+    border-radius: var(--t-cut-small) !important;
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+    padding: 6px 22px !important;
+}
+#overlayAcknowledge:hover, #serverSelectConfirm:hover, #accountSelectConfirm:hover { background: #25B4F2 !important; }
+#overlayDismiss, #serverSelectCancel, #accountSelectCancel { color: var(--t-ink-soft) !important; font-weight: 600 !important; }
+.serverListing, .accountListing {
+    background: var(--t-panel) !important;
+    border: 3px solid var(--t-border) !important;
+    border-radius: var(--t-cut-small) !important;
+    box-shadow: none !important;
+}
+.serverListing[selected], .accountListing[selected], .serverListing:hover, .accountListing:hover { background: #DDF3FD !important; border-color: var(--t-accent) !important; }
+.serverListingVersion, .serverListingRevision { background: var(--t-ink) !important; color: var(--t-panel) !important; border-radius: 6px 2px 6px 2px; }
+.serverMainServer { background: var(--t-accent) !important; color: #FFFFFF !important; border-radius: 6px 2px 6px 2px; }
+.serverMainServer *, .serverListingVersion *, .serverListingRevision * { color: inherit !important; }
+
+/* ---- settings ---- */
+#settingsContainer { background: var(--t-panel) !important; }
+#settingsContainer, #settingsContainer span, #settingsContainer div, #settingsContainer button, #settingsContainer a, #settingsContainer label, #settingsContainer input {
+    color: var(--t-ink);
+    text-shadow: none !important;
+}
+#settingsContainerLeft { border-right: 4px solid var(--t-border); }
+#settingsNavHeader { color: var(--t-accent) !important; font-weight: 700 !important; font-family: 'Tempus', sans-serif !important; letter-spacing: 1px; }
+.settingsNavItem { color: var(--t-ink-soft) !important; font-weight: 600 !important; }
+.settingsNavItem:hover, .settingsNavItem:focus { color: var(--t-ink) !important; text-shadow: none !important; }
+.settingsNavItem[selected] { color: var(--t-accent) !important; font-weight: 700 !important; }
+#settingsNavDone {
+    background: var(--t-accent) !important;
+    color: #FFFFFF !important;
+    border: 3px solid var(--t-border) !important;
+    border-radius: var(--t-cut-small) !important;
+    font-weight: 700 !important;
+    padding: 5px 18px !important;
+}
+.settingsNavSpacer, .settingsNavDivider, .settingsDivider { background: var(--t-ink) !important; opacity: 0.2; }
+.settingsHeaderText, .settingsTabHeader span:first-child { color: var(--t-ink) !important; font-weight: 700 !important; }
+.settingsHeaderDesc, .settingsFieldDesc, .settingsFieldTitle + span { color: var(--t-ink-soft) !important; }
+#settingsContainer input[type=text], #settingsContainer input[type=number], .settingsFileSelVal, .settingsSelectSelected {
+    background: var(--t-panel) !important;
+    color: var(--t-ink) !important;
+    border: 2px solid var(--t-border) !important;
+    border-radius: 8px 2px 8px 2px !important;
+}
+.settingsSelectOptions { background: var(--t-panel) !important; border: 2px solid var(--t-border) !important; }
+.settingsSelectOptions div:hover { background: #DDF3FD !important; }
+.settingsFileSelButton, .settingsAuthAccountSelect, .settingsAuthAccountLogOut, #settingsAddMicrosoftAccount, #settingsAddMojangAccount, .settingsDropinRemoveButton, #settingsUpdateActionButton, .settingsFileSelSel {
+    background: var(--t-panel) !important;
+    border: 2px solid var(--t-border) !important;
+    border-radius: 10px 3px 10px 3px !important;
+    color: var(--t-ink) !important;
+    font-weight: 700 !important;
+}
+.settingsFileSelButton:hover, .settingsAuthAccountSelect:hover, #settingsAddMicrosoftAccount:hover, #settingsAddMojangAccount:hover, #settingsUpdateActionButton:hover {
+    background: var(--t-accent) !important;
+    color: #FFFFFF !important;
+}
+.settingsAuthAccountSelect[selected] { background: var(--t-ok) !important; color: #FFFFFF !important; }
+.settingsAuthAccountLogOut:hover { background: var(--t-accent-2) !important; color: #FFFFFF !important; }
+.settingsAuthAccount, .settingsBaseMod, .settingsMod, .settingsDropinMod, #settingsAboutCurrentContainer, #settingsChangelogContainer, #settingsUpdateContainer {
+    background: var(--t-panel) !important;
+    border: 3px solid var(--t-border) !important;
+    border-radius: var(--t-cut-small) !important;
+    box-shadow: none !important;
+}
+.settingsModVersion, .settingsDropinModVersion { color: var(--t-ink-soft) !important; }
+.toggleSwitchSlider { background: var(--t-panel-sub) !important; border: 2px solid var(--t-border) !important; }
+input:checked + .toggleSwitchSlider { background: var(--t-accent) !important; }
+.toggleSwitchSlider:before { background: var(--t-ink) !important; border: none !important; }
+.rangeSliderBar { background: var(--t-accent) !important; }
+.rangeSlider { background: var(--t-panel-sub) !important; border: 2px solid var(--t-border); }
+.rangeSliderTrack { background: var(--t-panel) !important; border: 3px solid var(--t-border) !important; }
+#settingsContainer ::-webkit-scrollbar-thumb, ::-webkit-scrollbar-thumb { background: var(--t-ink) !important; box-shadow: none !important; border-radius: 4px; }
+#settingsAboutLogo { border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+#settingsAboutButtons a, .settingsAboutButton { color: var(--t-accent) !important; }
+#settingsCurrentAccountsHeader, .settingsAuthAccountTypeHeaderLeft span, .settingsAuthAccountTypeHeaderLeft svg { color: var(--t-ink) !important; fill: var(--t-ink); }
+#settingsMemoryStatus, .settingsMemoryStatusLabel, .settingsMemoryStatusValue { color: var(--t-ink) !important; }
+#settingsContainer svg path { fill: var(--t-ink); }
+#settingsNavDone:hover { background: #25B4F2 !important; }
+
+/* ---- loading ---- */
+#loadingContainer { background: #EAF1F8 !important; }
+#loadCenterImage { width: 150px !important; height: 150px !important; position: absolute; }
+#loadSpinnerImage { width: 250px !important; height: 250px !important; }
+#loadSpinnerContainer { display: flex; align-items: center; justify-content: center; }
