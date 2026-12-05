@@ -7,6 +7,7 @@
  *   pack.json           what the pack is: the server, the Fabric version, every mod and where it comes from
  *   bundled/            mods and other files that have no download anywhere else; served straight from the repo
  *   overrides/          files copied into the game folder (configs, options.txt, resource packs ...)
+ *                       ("links" in pack.json lists game-folder files that are downloaded from elsewhere instead)
  *   fabric/             the Fabric profile the tool writes
  *   distribution.json   the manifest the launcher reads; written by "build", never edited by hand
  *
@@ -272,6 +273,13 @@ async function build(){
         const module = { id, name: mod.name || r.name, type: 'FabricMod', artifact: known || await artifact(r.url, r.localFile) }
         if(mod.optional) module.required = { value: false, def: mod.enabledByDefault !== false }
         modules.push(module)
+    }
+
+    // links: files for the game folder that are downloaded from somewhere else (a resource pack or shader pack
+    // on Modrinth, say) instead of being kept in this repository: {path, url, size, md5}.
+    for(const link of pack.links || []){
+        const known = link.md5 && link.size ? { size: link.size, MD5: link.md5, url: link.url } : await artifact(link.url)
+        modules.push({ id: link.path, name: link.path, type: 'File', artifact: { ...known, path: link.path } })
     }
 
     // overrides/: every file there goes into the game folder. Settings marked "keep" are the player's after the first install.
