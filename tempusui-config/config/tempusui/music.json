@@ -1,0 +1,2489 @@
+{
+  "enabled": true,
+  "replaceVanillaMusic": true,
+  "volume": 1.0,
+  "fadeIn": 120,
+  "fadeOut": 120,
+  "settleTicks": 100,
+  "gapTicks": 40,
+  "changeGapTicks": 60,
+  "battle": {
+    "enabled": true,
+    "fadeIn": 20,
+    "fadeOut": 40,
+    "startDelay": 30,
+    "overrideCobblemon": "default",
+    "tracks": [],
+    "rules": [
+      {
+        "id": "gym_bug",
+        "opponent": "Aphidia",
+        "tracks": [
+          "vs_klara_remix_vanilluxepavilion"
+        ]
+      },
+      {
+        "id": "gym_dark",
+        "opponent": "Ron",
+        "tracks": [
+          "gladion_battle_jazz_cover_insaneintherainmusic"
+        ]
+      },
+      {
+        "id": "gym_dragon",
+        "opponent": "Sigurd",
+        "tracks": [
+          "johto_gym_leaders_elite_four_celtic_folk_metal_dj_raichu"
+        ]
+      },
+      {
+        "id": "gym_electric",
+        "opponent": "Liya",
+        "tracks": [
+          "electric_battle_gym_leader_elesa_raushna"
+        ]
+      },
+      {
+        "id": "gym_fairy",
+        "opponent": "Rosalie",
+        "tracks": [
+          "spider_dance_orchestral_cover_sully_orchestration"
+        ]
+      },
+      {
+        "id": "gym_fighting",
+        "opponent": "Tomoe",
+        "tracks": [
+          "vs_red_traditional_japanese_version_hyuman"
+        ]
+      },
+      {
+        "id": "gym_fire",
+        "opponent": "Gordon",
+        "tracks": [
+          "the_death_that_i_deservioli_metal_cover_richaadeb"
+        ]
+      },
+      {
+        "id": "gym_flying",
+        "opponent": "Capt. Atlas",
+        "tracks": [
+          "frontier_brain_remix_v_ii_glitchxcity"
+        ]
+      },
+      {
+        "id": "gym_ghost",
+        "opponent": "Christine",
+        "tracks": [
+          "lavender_town_epic_dark_anthony_lo_re"
+        ]
+      },
+      {
+        "id": "gym_grass",
+        "opponent": "Ranger Holly",
+        "tracks": [
+          "sinnoh_gym_leaders_theme_celtic_folk_metal_dj_raichu"
+        ]
+      },
+      {
+        "id": "gym_ground",
+        "opponent": "Dr. Jones",
+        "tracks": [
+          "sandopolis_zone_remix_gametal"
+        ]
+      },
+      {
+        "id": "gym_rock",
+        "opponent": "Silus",
+        "tracks": [
+          "gunmetal_action_western_rock_version_sheer_s_dream_music"
+        ]
+      },
+      {
+        "id": "gym_ice",
+        "opponent": "Melba",
+        "tracks": [
+          "swsh_gym_leader_battle_hi_tech_remix_the_musical_ghost"
+        ]
+      },
+      {
+        "id": "gym_normal",
+        "opponent": "Reid",
+        "tracks": [
+          "bba_elite_four_battle_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "gym_poison",
+        "opponent": "Cavion",
+        "tracks": [
+          "vs_team_skull_plumeria_remix_vanilluxepavilion"
+        ]
+      },
+      {
+        "id": "gym_psychic",
+        "opponent": "Cassie",
+        "tracks": [
+          "aether_paradise_trance_remix_vanilluxepavilion"
+        ]
+      },
+      {
+        "id": "gym_steel",
+        "opponent": "Gareth",
+        "tracks": [
+          "volo_s_theme_symphonic_metal_kieran_zane_roberts"
+        ]
+      },
+      {
+        "id": "gym_water",
+        "opponent": "Crawford",
+        "tracks": [
+          "trainer_battle_surf_rock_cover_130grit_sound_studio"
+        ]
+      },
+      {
+        "id": "galarian_birds",
+        "species": [
+          "articuno",
+          "zapdos",
+          "moltres"
+        ],
+        "aspect": "galarian",
+        "tracks": [
+          "battle_galarian_birds_gen_5_remix_pascal_van_den_bos"
+        ]
+      },
+      {
+        "id": "articuno_group",
+        "species": [
+          "articuno",
+          "zapdos",
+          "moltres"
+        ],
+        "tracks": [
+          "battle_articuno_zapdos_moltres_legendary_birds_remix_stevenmix"
+        ]
+      },
+      {
+        "id": "mewtwo",
+        "species": [
+          "mewtwo"
+        ],
+        "tracks": [
+          "battle_mewtwo_stadium_mewtwo_remix_glitchxcity",
+          "battle_mewtwo_xy_version_remix_zame"
+        ]
+      },
+      {
+        "id": "mew",
+        "species": [
+          "mew"
+        ],
+        "tracks": [
+          "battle_mew_remix_zame"
+        ]
+      },
+      {
+        "id": "raikou_group",
+        "species": [
+          "raikou",
+          "entei",
+          "suicune"
+        ],
+        "tracks": [
+          "battle_raikou_entei_suicune_remix_gametal"
+        ]
+      },
+      {
+        "id": "lugia",
+        "species": [
+          "lugia"
+        ],
+        "tracks": [
+          "battle_lugia_remaster_zame",
+          "battle_lugia_lugia_s_song_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "hooh",
+        "species": [
+          "hooh"
+        ],
+        "tracks": [
+          "battle_ho_oh_remastered_zame",
+          "vs_ho_oh_remix_kamex"
+        ]
+      },
+      {
+        "id": "celebi",
+        "species": [
+          "celebi"
+        ],
+        "tracks": [
+          "battle_celebi_misc"
+        ]
+      },
+      {
+        "id": "regirock_group",
+        "species": [
+          "regirock",
+          "regice",
+          "registeel"
+        ],
+        "tracks": [
+          "battle_regirock_regice_registeel_regi_trio_remix_glitchxcity",
+          "battle_regis_pokeremixstudio"
+        ]
+      },
+      {
+        "id": "latios_group",
+        "species": [
+          "latios",
+          "latias"
+        ],
+        "tracks": [
+          "battle_latios_latias_lala19357_the_zephyr"
+        ]
+      },
+      {
+        "id": "kyogre_group",
+        "species": [
+          "kyogre",
+          "groudon"
+        ],
+        "tracks": [
+          "battle_kyogre_groudon_weather_trio_remix_v_ii_glitchxcity",
+          "battle_primal_kyogre_groudon_symphonic_metal_falkkone"
+        ]
+      },
+      {
+        "id": "rayquaza",
+        "species": [
+          "rayquaza"
+        ],
+        "tracks": [
+          "battle_rayquaza_remix_zame",
+          "battle_mega_rayquaza_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "jirachi",
+        "species": [
+          "jirachi"
+        ],
+        "tracks": [
+          "battle_jirachi_remix_zame"
+        ]
+      },
+      {
+        "id": "deoxys",
+        "species": [
+          "deoxys"
+        ],
+        "tracks": [
+          "battle_deoxys_remastered_zame",
+          "battle_deoxys_cinematic_remix_aether"
+        ]
+      },
+      {
+        "id": "uxie_group",
+        "species": [
+          "uxie",
+          "mesprit",
+          "azelf"
+        ],
+        "tracks": [
+          "battle_uxie_mesprit_azelf_remastered_zame"
+        ]
+      },
+      {
+        "id": "dialga_group",
+        "species": [
+          "dialga",
+          "palkia"
+        ],
+        "tracks": [
+          "battle_dialga_palkia_arrangement_zame",
+          "battle_dialga_palkia_kamex"
+        ]
+      },
+      {
+        "id": "giratina",
+        "species": [
+          "giratina"
+        ],
+        "tracks": [
+          "battle_giratina_remix_glitchxcity",
+          "vs_giratina_vanilluxepavilion"
+        ]
+      },
+      {
+        "id": "heatran",
+        "species": [
+          "heatran"
+        ],
+        "tracks": [
+          "battle_heatran_regigigas_remix_zame"
+        ]
+      },
+      {
+        "id": "regigigas",
+        "species": [
+          "regigigas"
+        ],
+        "tracks": [
+          "battle_heatran_regigigas_remix_zame",
+          "battle_regigigas_remix_zame"
+        ]
+      },
+      {
+        "id": "cresselia",
+        "species": [
+          "cresselia"
+        ],
+        "tracks": [
+          "battle_cresselia_darkrai_remix_zame"
+        ]
+      },
+      {
+        "id": "darkrai",
+        "species": [
+          "darkrai"
+        ],
+        "tracks": [
+          "battle_cresselia_darkrai_remix_zame",
+          "battle_darkrai_remix_pokeremixstudio"
+        ]
+      },
+      {
+        "id": "shaymin",
+        "species": [
+          "shaymin"
+        ],
+        "tracks": [
+          "battle_shaymin_lizardon"
+        ]
+      },
+      {
+        "id": "arceus",
+        "species": [
+          "arceus"
+        ],
+        "tracks": [
+          "battle_arceus_epic_orchestral_luigigigas",
+          "battle_arceus_phase_1_2_zame"
+        ]
+      },
+      {
+        "id": "cobalion_group",
+        "species": [
+          "cobalion",
+          "terrakion",
+          "virizion"
+        ],
+        "tracks": [
+          "battle_cobalion_terrakion_virizion_remix_soaralot"
+        ]
+      },
+      {
+        "id": "reshiram_group",
+        "species": [
+          "reshiram",
+          "zekrom"
+        ],
+        "tracks": [
+          "battle_reshiram_zekrom_arrangement_zame"
+        ]
+      },
+      {
+        "id": "kyurem",
+        "species": [
+          "kyurem"
+        ],
+        "tracks": [
+          "battle_kyurem_black_white_remastered_lohweo",
+          "battle_kyurem_epic_metal_lucas_kleffert"
+        ]
+      },
+      {
+        "id": "tornadus_group",
+        "species": [
+          "tornadus",
+          "thundurus",
+          "landorus"
+        ],
+        "tracks": [
+          "battle_tornadus_thundurus_landorus_remastered_zame"
+        ]
+      },
+      {
+        "id": "genesect",
+        "species": [
+          "genesect"
+        ],
+        "tracks": [
+          "battle_genesect_lala19357"
+        ]
+      },
+      {
+        "id": "xerneas_group",
+        "species": [
+          "xerneas",
+          "yveltal"
+        ],
+        "tracks": [
+          "battle_xerneas_yveltal_legendary_remix_glitchxcity",
+          "battle_xerneas_yveltal_pokeremixstudio"
+        ]
+      },
+      {
+        "id": "zygarde",
+        "species": [
+          "zygarde"
+        ],
+        "tracks": [
+          "battle_zygarde_complete_forme_remix_zame"
+        ]
+      },
+      {
+        "id": "diancie_group",
+        "species": [
+          "diancie",
+          "hoopa",
+          "volcanion"
+        ],
+        "tracks": [
+          "battle_diancie_hoopa_volcanion_fl_remix"
+        ]
+      },
+      {
+        "id": "tapukoko_group",
+        "species": [
+          "tapukoko",
+          "tapulele",
+          "tapubulu",
+          "tapufini"
+        ],
+        "tracks": [
+          "battle_tapu_koko_lele_bulu_fini_guardian_deities_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "solgaleo_group",
+        "species": [
+          "solgaleo",
+          "lunala"
+        ],
+        "tracks": [
+          "battle_solgaleo_lunala_remix_zame",
+          "battle_solgaleo_lunala_symphonic_metal_falkkone"
+        ]
+      },
+      {
+        "id": "necrozma",
+        "species": [
+          "necrozma"
+        ],
+        "tracks": [
+          "battle_ultra_necrozma_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "nihilego_group",
+        "species": [
+          "nihilego",
+          "buzzwole",
+          "pheromosa",
+          "xurkitree",
+          "celesteela",
+          "kartana",
+          "guzzlord",
+          "poipole",
+          "naganadel",
+          "stakataka",
+          "blacephalon"
+        ],
+        "tracks": [
+          "battle_ultra_beasts_remix_mewmore"
+        ]
+      },
+      {
+        "id": "magearna",
+        "species": [
+          "magearna"
+        ],
+        "tracks": [
+          "battle_magearna_emdasche"
+        ]
+      },
+      {
+        "id": "marshadow",
+        "species": [
+          "marshadow"
+        ],
+        "tracks": [
+          "battle_marshadow_emdasche"
+        ]
+      },
+      {
+        "id": "zeraora",
+        "species": [
+          "zeraora"
+        ],
+        "tracks": [
+          "battle_zeraora_emdasche"
+        ]
+      },
+      {
+        "id": "zacian_group",
+        "species": [
+          "zacian",
+          "zamazenta"
+        ],
+        "tracks": [
+          "battle_zacian_zamazenta_remix_phase_1_kamex"
+        ]
+      },
+      {
+        "id": "eternatus",
+        "species": [
+          "eternatus"
+        ],
+        "tracks": [
+          "battle_eternatus_phase_3_remix_retrospecter"
+        ]
+      },
+      {
+        "id": "calyrex",
+        "species": [
+          "calyrex"
+        ],
+        "tracks": [
+          "battle_calyrex_ice_rider_remix_zame",
+          "battle_calyrex_final_remix_cover_vetrom"
+        ]
+      },
+      {
+        "id": "regieleki_group",
+        "species": [
+          "regieleki",
+          "regidrago"
+        ],
+        "tracks": [
+          "battle_regieleki_regidrago_legendary_titans_remix_q"
+        ]
+      },
+      {
+        "id": "koraidon_group",
+        "species": [
+          "koraidon",
+          "miraidon"
+        ],
+        "tracks": [
+          "battle_koraidon_miraidon_orchestral_remix_takuma_nishimura"
+        ]
+      },
+      {
+        "id": "wochien_group",
+        "species": [
+          "wochien",
+          "chienpao",
+          "tinglu",
+          "chiyu"
+        ],
+        "tracks": [
+          "battle_treasures_of_ruin_legendary_quartet_remix_glitchxcity",
+          "battle_treasures_of_ruin_pianoman"
+        ]
+      },
+      {
+        "id": "okidogi_group",
+        "species": [
+          "okidogi",
+          "munkidori",
+          "fezandipiti"
+        ],
+        "tracks": [
+          "battle_loyal_three_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "ogerpon",
+        "species": [
+          "ogerpon"
+        ],
+        "tracks": [
+          "battle_ogerpon_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "greattusk_group",
+        "species": [
+          "greattusk",
+          "screamtail",
+          "brutebonnet",
+          "fluttermane",
+          "slitherwing",
+          "sandyshocks",
+          "roaringmoon",
+          "walkingwake",
+          "gougingfire",
+          "ragingbolt",
+          "irontreads",
+          "ironbundle",
+          "ironhands",
+          "ironjugulis",
+          "ironmoth",
+          "ironthorns",
+          "ironvaliant",
+          "ironleaves",
+          "ironboulder",
+          "ironcrown"
+        ],
+        "tracks": [
+          "battle_paradox_area_zero_arrangement_zame"
+        ]
+      },
+      {
+        "id": "terapagos",
+        "species": [
+          "terapagos"
+        ],
+        "tracks": [
+          "battle_terapagos_remix_equalyze"
+        ]
+      },
+      {
+        "id": "wild_hisui",
+        "type": "wild",
+        "region": "hisui",
+        "tracks": [
+          "battle_noble_pokemon_remix_cover_vetrom"
+        ]
+      },
+      {
+        "id": "wild_kanto",
+        "type": "wild",
+        "region": "kanto",
+        "tracks": [
+          "kanto_wild_battle_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "wild_johto",
+        "type": "wild",
+        "region": "johto",
+        "tracks": [
+          "johto_wild_battle_remix_zame"
+        ]
+      },
+      {
+        "id": "wild_hoenn",
+        "type": "wild",
+        "region": "hoenn",
+        "tracks": [
+          "hoenn_wild_battle_remaster_zame"
+        ]
+      },
+      {
+        "id": "wild_sinnoh",
+        "type": "wild",
+        "region": "sinnoh",
+        "tracks": [
+          "sinnoh_wild_battle_remix_zame"
+        ]
+      },
+      {
+        "id": "wild_unova",
+        "type": "wild",
+        "region": "unova",
+        "tracks": [
+          "unova_wild_battle_orchestral_fl_remix"
+        ]
+      },
+      {
+        "id": "wild_kalos",
+        "type": "wild",
+        "region": "kalos",
+        "tracks": [
+          "kalos_wild_battle_remix_zame"
+        ]
+      },
+      {
+        "id": "wild_alola",
+        "type": "wild",
+        "region": "alola",
+        "tracks": [
+          "alola_wild_battle_remix_bliitzit"
+        ]
+      },
+      {
+        "id": "wild_paldea",
+        "type": "wild",
+        "region": "paldea",
+        "tracks": [
+          "paldea_wild_battle_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "wild",
+        "type": "wild",
+        "tracks": [
+          "kanto_wild_battle_remix_glitchxcity",
+          "johto_wild_battle_remix_zame",
+          "hoenn_wild_battle_remaster_zame",
+          "sinnoh_wild_battle_remix_zame",
+          "unova_wild_battle_orchestral_fl_remix",
+          "kalos_wild_battle_remix_zame",
+          "alola_wild_battle_remix_bliitzit",
+          "paldea_wild_battle_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "trainer_kanto",
+        "type": "trainer",
+        "region": "kanto",
+        "tracks": [
+          "kanto_trainer_dance_remix_glitchxcity",
+          "kanto_trainer_remaster_zame"
+        ]
+      },
+      {
+        "id": "trainer_johto",
+        "type": "trainer",
+        "region": "johto",
+        "tracks": [
+          "johto_trainer_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "trainer_hoenn",
+        "type": "trainer",
+        "region": "hoenn",
+        "tracks": [
+          "hoenn_trainer_remaster_zame"
+        ]
+      },
+      {
+        "id": "trainer_sinnoh",
+        "type": "trainer",
+        "region": "sinnoh",
+        "tracks": [
+          "sinnoh_trainer_battle_medley_insaneintherainmusic",
+          "sinnoh_trainer_remix_glitchxcity"
+        ]
+      },
+      {
+        "id": "trainer_unova",
+        "type": "trainer",
+        "region": "unova",
+        "tracks": [
+          "unova_trainer_arrangement_the_noble_demon"
+        ]
+      },
+      {
+        "id": "trainer_kalos",
+        "type": "trainer",
+        "region": "kalos",
+        "tracks": [
+          "kalos_trainer_remaster_zame"
+        ]
+      },
+      {
+        "id": "trainer_galar",
+        "type": "trainer",
+        "region": "galar",
+        "tracks": [
+          "galar_trainer_remix_zame"
+        ]
+      },
+      {
+        "id": "trainer",
+        "type": "trainer",
+        "tracks": [
+          "kanto_trainer_dance_remix_glitchxcity",
+          "kanto_trainer_remaster_zame",
+          "johto_trainer_remix_glitchxcity",
+          "hoenn_trainer_remaster_zame",
+          "sinnoh_trainer_battle_medley_insaneintherainmusic",
+          "sinnoh_trainer_remix_glitchxcity",
+          "unova_trainer_arrangement_the_noble_demon",
+          "kalos_trainer_remaster_zame",
+          "galar_trainer_remix_zame"
+        ]
+      }
+    ]
+  },
+  "tracks": {
+    "unitycity1": {
+      "file": "unitycity1.ogg",
+      "title": "Orbs",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "unitycity1a": {
+      "file": "unitycity1a.ogg",
+      "title": "Unity City II",
+      "volume": 0.2
+    },
+    "unitycity1b": {
+      "file": "unitycity1b.ogg",
+      "title": "Unity City III",
+      "volume": 0.2
+    },
+    "stayatyourhouse": {
+      "file": "stayatyourhouse.ogg",
+      "title": "I Really Want to Stay at Your House (Instrumental)",
+      "artist": "Rosa Walton & Hallie Coggins",
+      "volume": 0.2
+    },
+    "unity_archives": {
+      "file": "unity_archives.ogg",
+      "title": "Unity Archives",
+      "volume": 0.2
+    },
+    "larelance": {
+      "file": "larelance.ogg",
+      "title": "Guardia Millennial Fair (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "newtown": {
+      "file": "newtown.ogg",
+      "title": "Jubilife City (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "seikatsu": {
+      "file": "seikatsu.ogg",
+      "title": "Malie City (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "sneaktheme": {
+      "file": "sneaktheme.ogg",
+      "title": "Plant Sneaking Theme (Slowed)",
+      "artist": "SL0WED G3M5",
+      "volume": 0.2
+    },
+    "pikapark1": {
+      "file": "pikapark1.ogg",
+      "title": "Game Corner (Jazz Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "odyssey1": {
+      "file": "odyssey1.ogg",
+      "title": "Slateport City (Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "regalis_castle": {
+      "file": "regalis_castle.ogg",
+      "title": "Regalis Castle",
+      "volume": 0.2
+    },
+    "umigawa1": {
+      "file": "umigawa1.ogg",
+      "title": "Umigawa",
+      "volume": 0.2
+    },
+    "caligo1": {
+      "file": "caligo1.ogg",
+      "title": "Caligo",
+      "volume": 0.2
+    },
+    "plains1": {
+      "file": "plains1.ogg",
+      "title": "Relic Song (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "plains2": {
+      "file": "plains2.ogg",
+      "title": "Overworld (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "plainsnight1": {
+      "file": "plainsnight1.ogg",
+      "title": "Ocarina of Time Main Theme (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "snowy_plains1": {
+      "file": "snowy_plains1.ogg",
+      "title": "The Frostlands (Chill Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "ocean1": {
+      "file": "ocean1.ogg",
+      "title": "Cascarrafa (Lofi Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "forest1": {
+      "file": "forest1.ogg",
+      "title": "Secret of the Forest (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "badlands1": {
+      "file": "badlands1.ogg",
+      "title": "Geosenge Town (Arrangement)",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "unityacademy": {
+      "file": "unityacademy.ogg",
+      "title": "Blueberry Academy Theme (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "gerudo_valley": {
+      "file": "gerudo_valley_remix_zelda.ogg",
+      "title": "Gerudo Valley (Remix)",
+      "volume": 0.2
+    },
+    "ice_path": {
+      "file": "ice-path.ogg",
+      "title": "Ice Path (Remix)",
+      "volume": 0.2,
+      "artist": "GlitchxCity"
+    },
+    "mount_lanakila": {
+      "file": "mount-lanakila_remix_.ogg",
+      "title": "Mount Lanakila (Remix)",
+      "volume": 0.2,
+      "artist": "GlitchxCity"
+    },
+    "relic_castle": {
+      "file": "relic-castle-remix1.ogg",
+      "title": "Relic Castle (Remix)",
+      "volume": 0.2
+    },
+    "search_for_the_girl": {
+      "file": "search-for-the-girl.ogg",
+      "title": "Search for the Girl",
+      "volume": 0.2
+    },
+    "shoal_cave": {
+      "file": "shoal-cave.ogg",
+      "title": "Shoal Cave",
+      "volume": 0.2
+    },
+    "the_arc": {
+      "file": "the-arc-nothing-at-all.ogg",
+      "title": "Nothing at All",
+      "volume": 0.2
+    },
+    "eterna_forest_remix_glitchxcity": {
+      "file": "eterna_forest_remix_glitchxcity.ogg",
+      "title": "Eterna Forest (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "eterna_forest_jazz_insaneintherainmusic": {
+      "file": "eterna_forest_jazz_insaneintherainmusic.ogg",
+      "title": "Eterna Forest (Jazz)",
+      "artist": "insaneintherainmusic",
+      "volume": 0.2
+    },
+    "eterna_forest_remix_bdsp_zame": {
+      "file": "eterna_forest_remix_bdsp_zame.ogg",
+      "title": "Eterna Forest (Remix, BDSP)",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "viridian_forest_remix_glitchxcity": {
+      "file": "viridian_forest_remix_glitchxcity.ogg",
+      "title": "Viridian Forest (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "viridian_forest_epic_orchestral_luigigigas": {
+      "file": "viridian_forest_epic_orchestral_luigigigas.ogg",
+      "title": "Viridian Forest (Epic Orchestral)",
+      "artist": "Luigigigas",
+      "volume": 0.2
+    },
+    "national_park_remix_mewmore": {
+      "file": "national_park_remix_mewmore.ogg",
+      "title": "National Park (Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "national_park_remastered_zame": {
+      "file": "national_park_remastered_zame.ogg",
+      "title": "National Park: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "national_park_lofi_glitchxcity": {
+      "file": "national_park_lofi_glitchxcity.ogg",
+      "title": "National Park (Lofi)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "route_209_remix_glitchxcity": {
+      "file": "route_209_remix_glitchxcity.ogg",
+      "title": "Route 209 (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "route_209_day_remix_qumu": {
+      "file": "route_209_day_remix_qumu.ogg",
+      "title": "Route 209 (Day) Remix",
+      "artist": "Qumu",
+      "volume": 0.2
+    },
+    "route_216_day_remastered_zame": {
+      "file": "route_216_day_remastered_zame.ogg",
+      "title": "Route 216 (Day) Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "twinleaf_town_remix_mewmore": {
+      "file": "twinleaf_town_remix_mewmore.ogg",
+      "title": "Twinleaf Town (Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "twinleaf_town_braxton_burks": {
+      "file": "twinleaf_town_braxton_burks.ogg",
+      "title": "Twinleaf Town",
+      "artist": "Braxton Burks",
+      "volume": 0.2
+    },
+    "pallet_town_remix_qumu": {
+      "file": "pallet_town_remix_qumu.ogg",
+      "title": "Pallet Town [Remix]",
+      "artist": "Qumu",
+      "volume": 0.2
+    },
+    "littleroot_town_hyper_potions": {
+      "file": "littleroot_town_hyper_potions.ogg",
+      "title": "Littleroot Town",
+      "artist": "Hyper Potions",
+      "volume": 0.2
+    },
+    "azalea_town_blackthorn_city_gamechops": {
+      "file": "azalea_town_blackthorn_city_gamechops.ogg",
+      "title": "Azalea Town & Blackthorn City",
+      "artist": "GameChops",
+      "volume": 0.2
+    },
+    "azalea_town_blackthorn_city_remix_qumu": {
+      "file": "azalea_town_blackthorn_city_remix_qumu.ogg",
+      "title": "Azalea Town / Blackthorn City [Remix]",
+      "artist": "Qumu",
+      "volume": 0.2
+    },
+    "ecruteak_city_remix_elyon": {
+      "file": "ecruteak_city_remix_elyon.ogg",
+      "title": "Ecruteak City (Remix)",
+      "artist": "Elyon",
+      "volume": 0.2
+    },
+    "goldenrod_city_remix_qumu": {
+      "file": "goldenrod_city_remix_qumu.ogg",
+      "title": "Goldenrod City [Remix]",
+      "artist": "Qumu",
+      "volume": 0.2
+    },
+    "surf_r_s_remix_mewmore": {
+      "file": "surf_r_s_remix_mewmore.ogg",
+      "title": "Surf (R/S Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "surfing_theme_gsc_pokeremixstudio": {
+      "file": "surfing_theme_gsc_pokeremixstudio.ogg",
+      "title": "Surfing Theme (GSC)",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "surf_theme_remix_glitchxcity": {
+      "file": "surf_theme_remix_glitchxcity.ogg",
+      "title": "Surf Theme Remix",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "lake_verity_remastered_zame": {
+      "file": "lake_verity_remastered_zame.ogg",
+      "title": "Lake Verity: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "lake_theme_lofi_glitchxcity": {
+      "file": "lake_theme_lofi_glitchxcity.ogg",
+      "title": "Lake Theme (Lofi)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "lake_remix_mewmore": {
+      "file": "lake_remix_mewmore.ogg",
+      "title": "Lake (Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "dewford_town_remaster_zame": {
+      "file": "dewford_town_remaster_zame.ogg",
+      "title": "Dewford Town: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "canalave_city_night_remaster_zame": {
+      "file": "canalave_city_night_remaster_zame.ogg",
+      "title": "Canalave City (Night): Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "route_120_remastered_zame": {
+      "file": "route_120_remastered_zame.ogg",
+      "title": "Route 120: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "route_120_orchestral_pokestir": {
+      "file": "route_120_orchestral_pokestir.ogg",
+      "title": "Route 120: Orchestral",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "route_119_remaster_zame": {
+      "file": "route_119_remaster_zame.ogg",
+      "title": "Route 119: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "route_113_remix_pokeremixstudio": {
+      "file": "route_113_remix_pokeremixstudio.ogg",
+      "title": "Route 113 Remix",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "snowpoint_city_chill_remix_glitchxcity": {
+      "file": "snowpoint_city_chill_remix_glitchxcity.ogg",
+      "title": "Snowpoint City (Chill Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "snowpoint_city_remastered_zame": {
+      "file": "snowpoint_city_remastered_zame.ogg",
+      "title": "Snowpoint City: Remastered",
+      "artist": "Zame ft. Pokestir",
+      "volume": 0.2
+    },
+    "snowpoint_city_remix_mewmore": {
+      "file": "snowpoint_city_remix_mewmore.ogg",
+      "title": "Snowpoint City (Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "snowpoint_city_chill_trap_cg5": {
+      "file": "snowpoint_city_chill_trap_cg5.ogg",
+      "title": "Snowpoint City (Chill Trap)",
+      "artist": "CG5 & Nenorama",
+      "volume": 0.2
+    },
+    "route_216_night_remastered_zame": {
+      "file": "route_216_night_remastered_zame.ogg",
+      "title": "Route 216 (Night) Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "mt_coronet_remix_v_ii_glitchxcity": {
+      "file": "mt_coronet_remix_v_ii_glitchxcity.ogg",
+      "title": "Mt. Coronet (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "mt_coronet_remastered_zame": {
+      "file": "mt_coronet_remastered_zame.ogg",
+      "title": "Mt. Coronet (Remastered)",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "route_26_orchestral_pokestir": {
+      "file": "route_26_orchestral_pokestir.ogg",
+      "title": "Route 26: Orchestral",
+      "artist": "Pokestir",
+      "volume": 0.2
+    },
+    "sky_tower_remix_v_ii_glitchxcity": {
+      "file": "sky_tower_remix_v_ii_glitchxcity.ogg",
+      "title": "Sky Tower (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "sky_tower_remix_glitchxcity": {
+      "file": "sky_tower_remix_glitchxcity.ogg",
+      "title": "Sky Tower (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "dark_cave_2nd_remix_pokeremixstudio": {
+      "file": "dark_cave_2nd_remix_pokeremixstudio.ogg",
+      "title": "Dark Cave (2nd Remix)",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "dark_cave_ice_path_zame": {
+      "file": "dark_cave_ice_path_zame.ogg",
+      "title": "Dark Cave / Ice Path",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "caves_of_mt_moon_remaster_zame": {
+      "file": "caves_of_mt_moon_remaster_zame.ogg",
+      "title": "Caves of Mt. Moon: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "mt_pyre_summit_remix_glitchxcity": {
+      "file": "mt_pyre_summit_remix_glitchxcity.ogg",
+      "title": "Mt. Pyre Summit (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "mt_pyre_remix_pokeremixstudio": {
+      "file": "mt_pyre_remix_pokeremixstudio.ogg",
+      "title": "Mt. Pyre (Remix)",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "lavender_town_remix_qumu": {
+      "file": "lavender_town_remix_qumu.ogg",
+      "title": "Lavender Town [Remix]",
+      "artist": "Qumu",
+      "volume": 0.2
+    },
+    "lavender_town_2nd_remix_mewmore": {
+      "file": "lavender_town_2nd_remix_mewmore.ogg",
+      "title": "Lavender Town (2nd Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "lavender_town_epic_dark_anthony_lo_re": {
+      "file": "lavender_town_epic_dark_anthony_lo_re.ogg",
+      "title": "Lavender Town, Epic Dark",
+      "artist": "Anthony Lo Re",
+      "volume": 0.2
+    },
+    "team_rocket_hideout_remix_glitchxcity": {
+      "file": "team_rocket_hideout_remix_glitchxcity.ogg",
+      "title": "Team Rocket Hideout (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "team_rocket_hideout_deep_house_gamechops": {
+      "file": "team_rocket_hideout_deep_house_gamechops.ogg",
+      "title": "Team Rocket Hideout (Deep House)",
+      "artist": "GameChops",
+      "volume": 0.2
+    },
+    "victory_road_remix_glitchxcity": {
+      "file": "victory_road_remix_glitchxcity.ogg",
+      "title": "Victory Road (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "victory_road_champion_metal_toxicxeternity": {
+      "file": "victory_road_champion_metal_toxicxeternity.ogg",
+      "title": "Victory Road / Champion (Metal)",
+      "artist": "ToxicxEternity",
+      "volume": 0.2
+    },
+    "battle_dialga_palkia_arrangement_zame": {
+      "file": "battle_dialga_palkia_arrangement_zame.ogg",
+      "title": "Battle! Dialga/Palkia: Arrangement",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_at_spear_pillar_braxton_burks": {
+      "file": "battle_at_spear_pillar_braxton_burks.ogg",
+      "title": "Battle at Spear Pillar!",
+      "artist": "Braxton Burks",
+      "volume": 0.2
+    },
+    "cynthia_battle_2nd_remix_pokeremixstudio": {
+      "file": "cynthia_battle_2nd_remix_pokeremixstudio.ogg",
+      "title": "Cynthia Battle (2nd Remix)",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "champion_lance_red_symphonic_metal_falkkone": {
+      "file": "champion_lance_red_symphonic_metal_falkkone.ogg",
+      "title": "Champion Lance/Red, Symphonic Metal",
+      "artist": "FalKKonE",
+      "volume": 0.2
+    },
+    "spear_pillar_remastered_zame": {
+      "file": "spear_pillar_remastered_zame.ogg",
+      "title": "Spear Pillar: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "hall_of_fame_remastered_zame": {
+      "file": "hall_of_fame_remastered_zame.ogg",
+      "title": "Hall of Fame: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "twinleaf_town_lofi_glitchxcity": {
+      "file": "twinleaf_town_lofi_glitchxcity.ogg",
+      "title": "Twinleaf Town (Lofi)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "route_216_lo_fi_beat_mix_andreas_zoeller": {
+      "file": "route_216_lo_fi_beat_mix_andreas_zoeller.ogg",
+      "title": "Route 216 [Lo-Fi Beat Mix]",
+      "artist": "Andreas Zoeller",
+      "volume": 0.2
+    },
+    "canalave_city_lo_fi_beat_mix_andreas_zoeller": {
+      "file": "canalave_city_lo_fi_beat_mix_andreas_zoeller.ogg",
+      "title": "Canalave City [Lo-Fi Beat Mix]",
+      "artist": "Andreas Zoeller",
+      "volume": 0.2
+    },
+    "johto_boss_battle_remix_v_ii_glitchxcity": {
+      "file": "johto_boss_battle_remix_v_ii_glitchxcity.ogg",
+      "title": "Johto Boss Battle (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "kanto_wild_battle_remix_glitchxcity": {
+      "file": "kanto_wild_battle_remix_glitchxcity.ogg",
+      "title": "Kanto Wild Battle (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "johto_wild_battle_remix_zame": {
+      "file": "johto_wild_battle_remix_zame.ogg",
+      "title": "Johto Wild Battle: Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "hoenn_wild_battle_remaster_zame": {
+      "file": "hoenn_wild_battle_remaster_zame.ogg",
+      "title": "Hoenn Wild Battle: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "sinnoh_wild_battle_remix_zame": {
+      "file": "sinnoh_wild_battle_remix_zame.ogg",
+      "title": "Sinnoh Wild Battle: Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "unova_wild_battle_orchestral_fl_remix": {
+      "file": "unova_wild_battle_orchestral_fl_remix.ogg",
+      "title": "Unova Wild Battle (Orchestral)",
+      "artist": "FL.Remix",
+      "volume": 0.2
+    },
+    "kalos_wild_battle_remix_zame": {
+      "file": "kalos_wild_battle_remix_zame.ogg",
+      "title": "Kalos Wild Battle: Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "alola_wild_battle_remix_bliitzit": {
+      "file": "alola_wild_battle_remix_bliitzit.ogg",
+      "title": "Alola Wild Battle Remix",
+      "artist": "Bliitzit",
+      "volume": 0.2
+    },
+    "paldea_wild_battle_remix_glitchxcity": {
+      "file": "paldea_wild_battle_remix_glitchxcity.ogg",
+      "title": "Paldea Wild Battle (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "kanto_trainer_dance_remix_glitchxcity": {
+      "file": "kanto_trainer_dance_remix_glitchxcity.ogg",
+      "title": "Kanto Trainer (Dance Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "kanto_trainer_remaster_zame": {
+      "file": "kanto_trainer_remaster_zame.ogg",
+      "title": "Kanto Trainer: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "johto_trainer_remix_glitchxcity": {
+      "file": "johto_trainer_remix_glitchxcity.ogg",
+      "title": "Johto Trainer (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "hoenn_trainer_remaster_zame": {
+      "file": "hoenn_trainer_remaster_zame.ogg",
+      "title": "Hoenn Trainer: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "sinnoh_trainer_battle_medley_insaneintherainmusic": {
+      "file": "sinnoh_trainer_battle_medley_insaneintherainmusic.ogg",
+      "title": "Sinnoh Trainer Battle Medley",
+      "artist": "insaneintherainmusic",
+      "volume": 0.2
+    },
+    "sinnoh_trainer_remix_glitchxcity": {
+      "file": "sinnoh_trainer_remix_glitchxcity.ogg",
+      "title": "Sinnoh Trainer (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "unova_trainer_arrangement_the_noble_demon": {
+      "file": "unova_trainer_arrangement_the_noble_demon.ogg",
+      "title": "Unova Trainer Arrangement",
+      "artist": "The Noble Demon",
+      "volume": 0.2
+    },
+    "kalos_trainer_remaster_zame": {
+      "file": "kalos_trainer_remaster_zame.ogg",
+      "title": "Kalos Trainer: Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "galar_trainer_remix_zame": {
+      "file": "galar_trainer_remix_zame.ogg",
+      "title": "Galar Trainer: Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "final_battle_rival_remix_qumu": {
+      "file": "final_battle_rival_remix_qumu.ogg",
+      "title": "Final Battle! Rival [Remix]",
+      "artist": "Qumu",
+      "volume": 0.2
+    },
+    "johto_rival_remix_v_ii_glitchxcity": {
+      "file": "johto_rival_remix_v_ii_glitchxcity.ogg",
+      "title": "Johto Rival (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "sinnoh_rival_battle_pokeremixstudio": {
+      "file": "sinnoh_rival_battle_pokeremixstudio.ogg",
+      "title": "Sinnoh Rival Battle",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "hoenn_elite_4_remix_glitchxcity": {
+      "file": "hoenn_elite_4_remix_glitchxcity.ogg",
+      "title": "Hoenn Elite 4 (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "unova_elite_4_remastered_zame": {
+      "file": "unova_elite_4_remastered_zame.ogg",
+      "title": "Unova Elite 4: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "alola_elite_four_remix_vanilluxepavilion": {
+      "file": "alola_elite_four_remix_vanilluxepavilion.ogg",
+      "title": "Alola Elite Four [Remix]",
+      "artist": "VanilluxePavilion",
+      "volume": 0.2
+    },
+    "trainer_red_epic_remix_djthefishhead": {
+      "file": "trainer_red_epic_remix_djthefishhead.ogg",
+      "title": "Trainer Red Epic Remix",
+      "artist": "DJTheFishhead",
+      "volume": 0.2
+    },
+    "red_battle_theme_remix_jesterdist": {
+      "file": "red_battle_theme_remix_jesterdist.ogg",
+      "title": "Red Battle Theme Remix",
+      "artist": "jesterdist",
+      "volume": 0.2
+    },
+    "champion_steven_remix_v_ii_glitchxcity": {
+      "file": "champion_steven_remix_v_ii_glitchxcity.ogg",
+      "title": "Champion Steven (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "champion_iris_remix_glitchxcity": {
+      "file": "champion_iris_remix_glitchxcity.ogg",
+      "title": "Champion Iris (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "cyrus_boss_battle_remix_glitchxcity": {
+      "file": "cyrus_boss_battle_remix_glitchxcity.ogg",
+      "title": "Cyrus Boss Battle (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "n_s_final_battle_remix_glitchxcity": {
+      "file": "n_s_final_battle_remix_glitchxcity.ogg",
+      "title": "N's Final Battle (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "final_battle_king_n_remastered_zame": {
+      "file": "final_battle_king_n_remastered_zame.ogg",
+      "title": "Final Battle! King N: Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_ghetsis_bw2_remastered_zame": {
+      "file": "battle_ghetsis_bw2_remastered_zame.ogg",
+      "title": "Battle! Ghetsis (BW2): Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_ghetsis_remix_mewmore": {
+      "file": "battle_ghetsis_remix_mewmore.ogg",
+      "title": "Battle! Ghetsis (Remix)",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "battle_articuno_zapdos_moltres_legendary_birds_remix_stevenmix": {
+      "file": "battle_articuno_zapdos_moltres_legendary_birds_remix_stevenmix.ogg",
+      "title": "Battle! Articuno / Zapdos / Moltres · Legendary Birds Remix",
+      "artist": "StevenMix",
+      "volume": 0.2
+    },
+    "battle_galarian_birds_gen_5_remix_pascal_van_den_bos": {
+      "file": "battle_galarian_birds_gen_5_remix_pascal_van_den_bos.ogg",
+      "title": "Battle! Galarian Birds · Gen 5 Remix",
+      "artist": "Pascal van den Bos",
+      "volume": 0.2
+    },
+    "battle_mewtwo_stadium_mewtwo_remix_glitchxcity": {
+      "file": "battle_mewtwo_stadium_mewtwo_remix_glitchxcity.ogg",
+      "title": "Battle! Mewtwo · Stadium Mewtwo (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_mewtwo_xy_version_remix_zame": {
+      "file": "battle_mewtwo_xy_version_remix_zame.ogg",
+      "title": "Battle! Mewtwo · XY version Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_mew_remix_zame": {
+      "file": "battle_mew_remix_zame.ogg",
+      "title": "Battle! Mew Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_raikou_entei_suicune_remix_gametal": {
+      "file": "battle_raikou_entei_suicune_remix_gametal.ogg",
+      "title": "Battle! Raikou / Entei / Suicune · Remix",
+      "artist": "GaMetal",
+      "volume": 0.2
+    },
+    "battle_lugia_remaster_zame": {
+      "file": "battle_lugia_remaster_zame.ogg",
+      "title": "Battle! Lugia · Remaster",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_lugia_lugia_s_song_remix_glitchxcity": {
+      "file": "battle_lugia_lugia_s_song_remix_glitchxcity.ogg",
+      "title": "Battle! Lugia · Lugia's Song (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_ho_oh_remastered_zame": {
+      "file": "battle_ho_oh_remastered_zame.ogg",
+      "title": "Battle! Ho-Oh · Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "vs_ho_oh_remix_kamex": {
+      "file": "vs_ho_oh_remix_kamex.ogg",
+      "title": "Vs. Ho-Oh Remix",
+      "artist": "Kamex",
+      "volume": 0.2
+    },
+    "battle_celebi_misc": {
+      "file": "battle_celebi_misc.ogg",
+      "title": "Battle! Celebi",
+      "artist": "MisC",
+      "volume": 0.2
+    },
+    "battle_regirock_regice_registeel_regi_trio_remix_glitchxcity": {
+      "file": "battle_regirock_regice_registeel_regi_trio_remix_glitchxcity.ogg",
+      "title": "Battle! Regirock / Regice / Registeel · Regi Trio (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_regis_pokeremixstudio": {
+      "file": "battle_regis_pokeremixstudio.ogg",
+      "title": "Battle! Regis",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "battle_latios_latias_lala19357_the_zephyr": {
+      "file": "battle_latios_latias_lala19357_the_zephyr.ogg",
+      "title": "Battle! Latios / Latias",
+      "artist": "Lala19357 (The Zephyr)",
+      "volume": 0.2
+    },
+    "battle_kyogre_groudon_weather_trio_remix_v_ii_glitchxcity": {
+      "file": "battle_kyogre_groudon_weather_trio_remix_v_ii_glitchxcity.ogg",
+      "title": "Battle! Kyogre / Groudon · Weather Trio (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_primal_kyogre_groudon_symphonic_metal_falkkone": {
+      "file": "battle_primal_kyogre_groudon_symphonic_metal_falkkone.ogg",
+      "title": "Battle! Primal Kyogre / Groudon · Symphonic Metal",
+      "artist": "FalKKonE",
+      "volume": 0.2
+    },
+    "battle_rayquaza_remix_zame": {
+      "file": "battle_rayquaza_remix_zame.ogg",
+      "title": "Battle! Rayquaza · Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_mega_rayquaza_remix_glitchxcity": {
+      "file": "battle_mega_rayquaza_remix_glitchxcity.ogg",
+      "title": "Battle! Mega Rayquaza · Remix",
+      "artist": "GlitchxCity & Vector U",
+      "volume": 0.2
+    },
+    "battle_jirachi_remix_zame": {
+      "file": "battle_jirachi_remix_zame.ogg",
+      "title": "Battle! Jirachi · Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_deoxys_remastered_zame": {
+      "file": "battle_deoxys_remastered_zame.ogg",
+      "title": "Battle! Deoxys · Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_deoxys_cinematic_remix_aether": {
+      "file": "battle_deoxys_cinematic_remix_aether.ogg",
+      "title": "Battle! Deoxys · Cinematic Remix",
+      "artist": "Aether & Chaos",
+      "volume": 0.2
+    },
+    "battle_uxie_mesprit_azelf_remastered_zame": {
+      "file": "battle_uxie_mesprit_azelf_remastered_zame.ogg",
+      "title": "Battle! Uxie / Mesprit / Azelf · Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_dialga_palkia_kamex": {
+      "file": "battle_dialga_palkia_kamex.ogg",
+      "title": "Battle! Dialga / Palkia",
+      "artist": "Kamex & Kalbur",
+      "volume": 0.2
+    },
+    "battle_giratina_remix_glitchxcity": {
+      "file": "battle_giratina_remix_glitchxcity.ogg",
+      "title": "Battle! Giratina · Remix",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "vs_giratina_vanilluxepavilion": {
+      "file": "vs_giratina_vanilluxepavilion.ogg",
+      "title": "Vs Giratina",
+      "artist": "VanilluxePavilion",
+      "volume": 0.2
+    },
+    "battle_heatran_regigigas_remix_zame": {
+      "file": "battle_heatran_regigigas_remix_zame.ogg",
+      "title": "Battle! Heatran & Regigigas · Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_regigigas_remix_zame": {
+      "file": "battle_regigigas_remix_zame.ogg",
+      "title": "Battle! Regigigas · Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_cresselia_darkrai_remix_zame": {
+      "file": "battle_cresselia_darkrai_remix_zame.ogg",
+      "title": "Battle! Cresselia & Darkrai · Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_darkrai_remix_pokeremixstudio": {
+      "file": "battle_darkrai_remix_pokeremixstudio.ogg",
+      "title": "Battle! Darkrai · Remix",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "battle_shaymin_lizardon": {
+      "file": "battle_shaymin_lizardon.ogg",
+      "title": "Battle! Shaymin",
+      "artist": "Lizardon",
+      "volume": 0.2
+    },
+    "battle_arceus_epic_orchestral_luigigigas": {
+      "file": "battle_arceus_epic_orchestral_luigigigas.ogg",
+      "title": "Battle! Arceus · Epic Orchestral",
+      "artist": "Luigigigas",
+      "volume": 0.2
+    },
+    "battle_arceus_phase_1_2_zame": {
+      "file": "battle_arceus_phase_1_2_zame.ogg",
+      "title": "Battle! Arceus · Phase 1 & 2",
+      "artist": "Zame ft. Pokestir",
+      "volume": 0.2
+    },
+    "battle_cobalion_terrakion_virizion_remix_soaralot": {
+      "file": "battle_cobalion_terrakion_virizion_remix_soaralot.ogg",
+      "title": "Battle! Cobalion / Terrakion / Virizion · Remix",
+      "artist": "Soaralot",
+      "volume": 0.2
+    },
+    "battle_reshiram_zekrom_arrangement_zame": {
+      "file": "battle_reshiram_zekrom_arrangement_zame.ogg",
+      "title": "Battle! Reshiram / Zekrom · Arrangement",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_kyurem_black_white_remastered_lohweo": {
+      "file": "battle_kyurem_black_white_remastered_lohweo.ogg",
+      "title": "Battle! Kyurem (Black/White) · Remastered",
+      "artist": "Lohweo",
+      "volume": 0.2
+    },
+    "battle_kyurem_epic_metal_lucas_kleffert": {
+      "file": "battle_kyurem_epic_metal_lucas_kleffert.ogg",
+      "title": "Battle! Kyurem · Epic Metal",
+      "artist": "Lucas Kleffert",
+      "volume": 0.2
+    },
+    "battle_tornadus_thundurus_landorus_remastered_zame": {
+      "file": "battle_tornadus_thundurus_landorus_remastered_zame.ogg",
+      "title": "Battle! Tornadus / Thundurus / Landorus · Remastered",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_genesect_lala19357": {
+      "file": "battle_genesect_lala19357.ogg",
+      "title": "Battle! Genesect",
+      "artist": "Lala19357",
+      "volume": 0.2
+    },
+    "battle_xerneas_yveltal_legendary_remix_glitchxcity": {
+      "file": "battle_xerneas_yveltal_legendary_remix_glitchxcity.ogg",
+      "title": "Battle! Xerneas / Yveltal · Legendary (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_xerneas_yveltal_pokeremixstudio": {
+      "file": "battle_xerneas_yveltal_pokeremixstudio.ogg",
+      "title": "Battle! Xerneas / Yveltal",
+      "artist": "PokeRemixStudio",
+      "volume": 0.2
+    },
+    "battle_zygarde_complete_forme_remix_zame": {
+      "file": "battle_zygarde_complete_forme_remix_zame.ogg",
+      "title": "Battle! Zygarde · Complete Forme Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_diancie_hoopa_volcanion_fl_remix": {
+      "file": "battle_diancie_hoopa_volcanion_fl_remix.ogg",
+      "title": "Battle! Diancie / Hoopa / Volcanion",
+      "artist": "FL.Remix",
+      "volume": 0.2
+    },
+    "battle_tapu_koko_lele_bulu_fini_guardian_deities_remix_glitchxcity": {
+      "file": "battle_tapu_koko_lele_bulu_fini_guardian_deities_remix_glitchxcity.ogg",
+      "title": "Battle! Tapu Koko / Lele / Bulu / Fini · Guardian Deities (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_solgaleo_lunala_remix_zame": {
+      "file": "battle_solgaleo_lunala_remix_zame.ogg",
+      "title": "Battle! Solgaleo / Lunala · Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_solgaleo_lunala_symphonic_metal_falkkone": {
+      "file": "battle_solgaleo_lunala_symphonic_metal_falkkone.ogg",
+      "title": "Battle! Solgaleo / Lunala · Symphonic Metal",
+      "artist": "FalKKonE",
+      "volume": 0.2
+    },
+    "battle_ultra_necrozma_remix_glitchxcity": {
+      "file": "battle_ultra_necrozma_remix_glitchxcity.ogg",
+      "title": "Battle! Ultra Necrozma · Remix",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_ultra_beasts_remix_mewmore": {
+      "file": "battle_ultra_beasts_remix_mewmore.ogg",
+      "title": "Battle! Ultra Beasts · Remix",
+      "artist": "Mewmore",
+      "volume": 0.2
+    },
+    "battle_magearna_emdasche": {
+      "file": "battle_magearna_emdasche.ogg",
+      "title": "Battle! Magearna",
+      "artist": "Emdasche",
+      "volume": 0.2
+    },
+    "battle_marshadow_emdasche": {
+      "file": "battle_marshadow_emdasche.ogg",
+      "title": "Battle! Marshadow",
+      "artist": "Emdasche",
+      "volume": 0.2
+    },
+    "battle_zeraora_emdasche": {
+      "file": "battle_zeraora_emdasche.ogg",
+      "title": "Battle! Zeraora",
+      "artist": "Emdasche",
+      "volume": 0.2
+    },
+    "battle_zacian_zamazenta_remix_phase_1_kamex": {
+      "file": "battle_zacian_zamazenta_remix_phase_1_kamex.ogg",
+      "title": "Battle! Zacian / Zamazenta · Remix (Phase 1)",
+      "artist": "Kamex",
+      "volume": 0.2
+    },
+    "battle_eternatus_phase_3_remix_retrospecter": {
+      "file": "battle_eternatus_phase_3_remix_retrospecter.ogg",
+      "title": "Battle! Eternatus · Phase 3 Remix",
+      "artist": "RetroSpecter",
+      "volume": 0.2
+    },
+    "battle_calyrex_ice_rider_remix_zame": {
+      "file": "battle_calyrex_ice_rider_remix_zame.ogg",
+      "title": "Battle! Calyrex · Ice Rider Remix",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_calyrex_final_remix_cover_vetrom": {
+      "file": "battle_calyrex_final_remix_cover_vetrom.ogg",
+      "title": "Battle! Calyrex · Final, Remix Cover",
+      "artist": "Vetrom",
+      "volume": 0.2
+    },
+    "battle_regieleki_regidrago_legendary_titans_remix_q": {
+      "file": "battle_regieleki_regidrago_legendary_titans_remix_q.ogg",
+      "title": "Battle! Regieleki / Regidrago · Legendary Titans Remix",
+      "artist": "Q",
+      "volume": 0.2
+    },
+    "battle_noble_pokemon_remix_cover_vetrom": {
+      "file": "battle_noble_pokemon_remix_cover_vetrom.ogg",
+      "title": "Battle! Noble Pokémon · Remix Cover",
+      "artist": "Vetrom",
+      "volume": 0.2
+    },
+    "battle_koraidon_miraidon_orchestral_remix_takuma_nishimura": {
+      "file": "battle_koraidon_miraidon_orchestral_remix_takuma_nishimura.ogg",
+      "title": "Battle! Koraidon / Miraidon · Orchestral Remix",
+      "artist": "Takuma Nishimura",
+      "volume": 0.2
+    },
+    "battle_treasures_of_ruin_legendary_quartet_remix_glitchxcity": {
+      "file": "battle_treasures_of_ruin_legendary_quartet_remix_glitchxcity.ogg",
+      "title": "Battle! Treasures of Ruin · Legendary Quartet (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_treasures_of_ruin_pianoman": {
+      "file": "battle_treasures_of_ruin_pianoman.ogg",
+      "title": "Battle! Treasures of Ruin",
+      "artist": "PianoMan",
+      "volume": 0.2
+    },
+    "battle_loyal_three_remix_glitchxcity": {
+      "file": "battle_loyal_three_remix_glitchxcity.ogg",
+      "title": "Battle! Loyal Three · Remix",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_ogerpon_remix_glitchxcity": {
+      "file": "battle_ogerpon_remix_glitchxcity.ogg",
+      "title": "Battle! Ogerpon · Remix",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "battle_paradox_area_zero_arrangement_zame": {
+      "file": "battle_paradox_area_zero_arrangement_zame.ogg",
+      "title": "Battle! Paradox / Area Zero · Arrangement",
+      "artist": "Zame",
+      "volume": 0.2
+    },
+    "battle_terapagos_remix_equalyze": {
+      "file": "battle_terapagos_remix_equalyze.ogg",
+      "title": "Battle! Terapagos · Remix",
+      "artist": "Equalyze",
+      "volume": 0.2
+    },
+    "vs_klara_remix_vanilluxepavilion": {
+      "file": "vs_klara_remix_vanilluxepavilion.ogg",
+      "title": "Vs. Klara [Remix]",
+      "artist": "VanilluxePavilion",
+      "volume": 0.2
+    },
+    "gladion_battle_jazz_cover_insaneintherainmusic": {
+      "file": "gladion_battle_jazz_cover_insaneintherainmusic.ogg",
+      "title": "Gladion Battle (Jazz Cover)",
+      "artist": "insaneintherainmusic",
+      "volume": 0.2
+    },
+    "johto_gym_leaders_elite_four_celtic_folk_metal_dj_raichu": {
+      "file": "johto_gym_leaders_elite_four_celtic_folk_metal_dj_raichu.ogg",
+      "title": "Johto Gym Leaders & Elite Four (Celtic Folk Metal)",
+      "artist": "DJ Raichu",
+      "volume": 0.2
+    },
+    "electric_battle_gym_leader_elesa_raushna": {
+      "file": "electric_battle_gym_leader_elesa_raushna.ogg",
+      "title": "Electric Battle! Gym Leader Elesa",
+      "artist": "Raushna",
+      "volume": 0.2
+    },
+    "spider_dance_orchestral_cover_sully_orchestration": {
+      "file": "spider_dance_orchestral_cover_sully_orchestration.ogg",
+      "title": "Spider Dance (Orchestral Cover)",
+      "artist": "Sully Orchestration",
+      "volume": 0.2
+    },
+    "vs_red_traditional_japanese_version_hyuman": {
+      "file": "vs_red_traditional_japanese_version_hyuman.ogg",
+      "title": "Vs Red (Traditional Japanese Version)",
+      "artist": "Hyuman",
+      "volume": 0.2
+    },
+    "the_death_that_i_deservioli_metal_cover_richaadeb": {
+      "file": "the_death_that_i_deservioli_metal_cover_richaadeb.ogg",
+      "title": "The Death That I Deservioli (Metal Cover)",
+      "artist": "RichaadEB",
+      "volume": 0.2
+    },
+    "frontier_brain_remix_v_ii_glitchxcity": {
+      "file": "frontier_brain_remix_v_ii_glitchxcity.ogg",
+      "title": "Frontier Brain (Remix v.II)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "sinnoh_gym_leaders_theme_celtic_folk_metal_dj_raichu": {
+      "file": "sinnoh_gym_leaders_theme_celtic_folk_metal_dj_raichu.ogg",
+      "title": "Sinnoh Gym Leaders Theme (Celtic Folk Metal)",
+      "artist": "DJ Raichu",
+      "volume": 0.2
+    },
+    "sandopolis_zone_remix_gametal": {
+      "file": "sandopolis_zone_remix_gametal.ogg",
+      "title": "Sandopolis Zone (Remix)",
+      "artist": "GaMetal",
+      "volume": 0.2
+    },
+    "gunmetal_action_western_rock_version_sheer_s_dream_music": {
+      "file": "gunmetal_action_western_rock_version_sheer_s_dream_music.ogg",
+      "title": "Gunmetal Action (Western Rock Version)",
+      "artist": "Sheer's Dream Music",
+      "volume": 0.2
+    },
+    "swsh_gym_leader_battle_hi_tech_remix_the_musical_ghost": {
+      "file": "swsh_gym_leader_battle_hi_tech_remix_the_musical_ghost.ogg",
+      "title": "SwSh Gym Leader Battle [Hi-Tech Remix]",
+      "artist": "The Musical Ghost",
+      "volume": 0.2
+    },
+    "bba_elite_four_battle_remix_glitchxcity": {
+      "file": "bba_elite_four_battle_remix_glitchxcity.ogg",
+      "title": "BBA Elite Four Battle (Remix)",
+      "artist": "GlitchxCity",
+      "volume": 0.2
+    },
+    "vs_team_skull_plumeria_remix_vanilluxepavilion": {
+      "file": "vs_team_skull_plumeria_remix_vanilluxepavilion.ogg",
+      "title": "Vs Team Skull Plumeria [Remix]",
+      "artist": "VanilluxePavilion",
+      "volume": 0.2
+    },
+    "aether_paradise_trance_remix_vanilluxepavilion": {
+      "file": "aether_paradise_trance_remix_vanilluxepavilion.ogg",
+      "title": "Aether Paradise [Trance Remix]",
+      "artist": "VanilluxePavilion",
+      "volume": 0.2
+    },
+    "volo_s_theme_symphonic_metal_kieran_zane_roberts": {
+      "file": "volo_s_theme_symphonic_metal_kieran_zane_roberts.ogg",
+      "title": "Volo's Theme (Symphonic Metal)",
+      "artist": "Kieran Zane Roberts",
+      "volume": 0.2
+    },
+    "trainer_battle_surf_rock_cover_130grit_sound_studio": {
+      "file": "trainer_battle_surf_rock_cover_130grit_sound_studio.ogg",
+      "title": "Trainer Battle (Surf Rock Cover)",
+      "artist": "130Grit Sound Studio",
+      "volume": 0.2
+    }
+  },
+  "rules": [
+    {
+      "id": "unity_archives",
+      "box": [
+        -216,
+        10,
+        -607,
+        -161,
+        63,
+        -566
+      ],
+      "priority": 340,
+      "tracks": [
+        "unity_archives"
+      ],
+      "fadeIn": 30,
+      "fadeOut": 120
+    },
+    {
+      "id": "unity_city_rainy_night",
+      "location": "Unity City",
+      "time": [
+        13000,
+        23120
+      ],
+      "weather": "rain",
+      "tracks": [
+        "stayatyourhouse"
+      ],
+      "fadeIn": 60,
+      "fadeOut": 60
+    },
+    {
+      "id": "unity_city",
+      "location": "Unity City",
+      "tracks": [
+        "unitycity1",
+        "unitycity1a",
+        "unitycity1b"
+      ],
+      "fadeIn": 80,
+      "fadeOut": 120
+    },
+    {
+      "id": "la_relance",
+      "location": "La Relance",
+      "tracks": [
+        "larelance"
+      ],
+      "fadeIn": 60,
+      "fadeOut": 60
+    },
+    {
+      "id": "umigawa",
+      "location": "Umigawa",
+      "tracks": [
+        "umigawa1"
+      ],
+      "fadeIn": 80,
+      "fadeOut": 120
+    },
+    {
+      "id": "odyssey_city",
+      "location": "Odyssey City",
+      "tracks": [
+        "odyssey1"
+      ],
+      "fadeIn": 80,
+      "fadeOut": 120
+    },
+    {
+      "id": "newtown",
+      "box": [
+        1888,
+        50,
+        -787,
+        2112,
+        300,
+        -480
+      ],
+      "tracks": [
+        "newtown"
+      ],
+      "fadeIn": 30,
+      "fadeOut": 30
+    },
+    {
+      "id": "seikatsu",
+      "box": [
+        -1297,
+        0,
+        -1706,
+        -1072,
+        300,
+        -1467
+      ],
+      "tracks": [
+        "seikatsu"
+      ],
+      "fadeIn": 60,
+      "fadeOut": 60
+    },
+    {
+      "id": "gov_lab",
+      "box": [
+        -1350,
+        60,
+        1524,
+        -1290,
+        70,
+        1548
+      ],
+      "tracks": [
+        "sneaktheme"
+      ],
+      "fadeIn": 60,
+      "fadeOut": 60
+    },
+    {
+      "id": "pika_park",
+      "box": [
+        -244,
+        50,
+        385,
+        3,
+        300,
+        639
+      ],
+      "tracks": [
+        "pikapark1"
+      ],
+      "fadeIn": 80,
+      "fadeOut": 120
+    },
+    {
+      "id": "regalis_castle",
+      "box": [
+        390,
+        30,
+        748,
+        647,
+        300,
+        942
+      ],
+      "tracks": [
+        "regalis_castle"
+      ],
+      "fadeIn": 80,
+      "fadeOut": 120
+    },
+    {
+      "id": "caligo",
+      "box": [
+        -680,
+        10,
+        878,
+        -390,
+        300,
+        1171
+      ],
+      "tracks": [
+        "caligo1"
+      ],
+      "fadeIn": 80,
+      "fadeOut": 120
+    },
+    {
+      "id": "deep_dark",
+      "biomes": [
+        "minecraft:deep_dark"
+      ],
+      "priority": 140,
+      "tracks": [
+        "mt_pyre_summit_remix_glitchxcity",
+        "mt_pyre_remix_pokeremixstudio",
+        "lavender_town_remix_qumu",
+        "lavender_town_2nd_remix_mewmore",
+        "lavender_town_epic_dark_anthony_lo_re"
+      ]
+    },
+    {
+      "id": "caves",
+      "biomes": [
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves"
+      ],
+      "priority": 130,
+      "tracks": [
+        "ice_path",
+        "dark_cave_2nd_remix_pokeremixstudio",
+        "dark_cave_ice_path_zame",
+        "caves_of_mt_moon_remaster_zame",
+        "shoal_cave"
+      ]
+    },
+    {
+      "id": "snow_night",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "#minecraft:is_taiga",
+        "minecraft:snowy_beach",
+        "minecraft:frozen_river",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "time": [
+        13000,
+        23120
+      ],
+      "priority": 170,
+      "tracks": [
+        "snowy_plains1",
+        "snowpoint_city_chill_remix_glitchxcity",
+        "snowpoint_city_remastered_zame",
+        "snowpoint_city_remix_mewmore",
+        "snowpoint_city_chill_trap_cg5",
+        "route_216_night_remastered_zame"
+      ]
+    },
+    {
+      "id": "snow",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "#minecraft:is_taiga",
+        "minecraft:snowy_beach",
+        "minecraft:frozen_river",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "priority": 160,
+      "tracks": [
+        "snowy_plains1",
+        "snowpoint_city_chill_remix_glitchxcity",
+        "snowpoint_city_remastered_zame",
+        "snowpoint_city_remix_mewmore",
+        "snowpoint_city_chill_trap_cg5"
+      ]
+    },
+    {
+      "id": "mountains",
+      "biomes": [
+        "minecraft:jagged_peaks",
+        "minecraft:frozen_peaks",
+        "minecraft:stony_peaks",
+        "minecraft:snowy_slopes",
+        "minecraft:grove",
+        "minecraft:windswept_hills",
+        "minecraft:windswept_gravelly_hills"
+      ],
+      "priority": 115,
+      "tracks": [
+        "mt_coronet_remix_v_ii_glitchxcity",
+        "mt_coronet_remastered_zame",
+        "mount_lanakila",
+        "route_26_orchestral_pokestir",
+        "sky_tower_remix_v_ii_glitchxcity",
+        "sky_tower_remix_glitchxcity"
+      ]
+    },
+    {
+      "id": "flowers",
+      "biomes": [
+        "minecraft:flower_forest",
+        "minecraft:cherry_grove",
+        "minecraft:meadow"
+      ],
+      "priority": 110,
+      "tracks": [
+        "national_park_remix_mewmore",
+        "national_park_remastered_zame",
+        "national_park_lofi_glitchxcity",
+        "route_209_remix_glitchxcity",
+        "route_209_day_remix_qumu"
+      ]
+    },
+    {
+      "id": "plains_night",
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains"
+      ],
+      "time": [
+        13000,
+        23120
+      ],
+      "tracks": [
+        "plainsnight1",
+        "twinleaf_town_remix_mewmore",
+        "twinleaf_town_braxton_burks",
+        "pallet_town_remix_qumu",
+        "littleroot_town_hyper_potions",
+        "azalea_town_blackthorn_city_gamechops",
+        "azalea_town_blackthorn_city_remix_qumu",
+        "ecruteak_city_remix_elyon",
+        "goldenrod_city_remix_qumu"
+      ]
+    },
+    {
+      "id": "plains",
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains"
+      ],
+      "tracks": [
+        "plains1",
+        "plains2",
+        "route_216_day_remastered_zame",
+        "twinleaf_town_remix_mewmore",
+        "twinleaf_town_braxton_burks",
+        "pallet_town_remix_qumu",
+        "littleroot_town_hyper_potions",
+        "azalea_town_blackthorn_city_gamechops",
+        "azalea_town_blackthorn_city_remix_qumu",
+        "ecruteak_city_remix_elyon",
+        "goldenrod_city_remix_qumu"
+      ]
+    },
+    {
+      "id": "water_night",
+      "biomes": [
+        "#minecraft:is_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "minecraft:stony_shore"
+      ],
+      "time": [
+        13000,
+        23120
+      ],
+      "tracks": [
+        "ocean1",
+        "surf_r_s_remix_mewmore",
+        "surfing_theme_gsc_pokeremixstudio",
+        "surf_theme_remix_glitchxcity",
+        "lake_verity_remastered_zame",
+        "lake_theme_lofi_glitchxcity",
+        "lake_remix_mewmore",
+        "dewford_town_remaster_zame",
+        "canalave_city_night_remaster_zame"
+      ]
+    },
+    {
+      "id": "water",
+      "biomes": [
+        "#minecraft:is_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "minecraft:stony_shore"
+      ],
+      "tracks": [
+        "ocean1",
+        "surf_r_s_remix_mewmore",
+        "surfing_theme_gsc_pokeremixstudio",
+        "surf_theme_remix_glitchxcity",
+        "lake_verity_remastered_zame",
+        "lake_theme_lofi_glitchxcity",
+        "lake_remix_mewmore",
+        "dewford_town_remaster_zame"
+      ]
+    },
+    {
+      "id": "jungle_swamp",
+      "biomes": [
+        "#minecraft:is_jungle",
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp"
+      ],
+      "tracks": [
+        "route_120_remastered_zame",
+        "route_120_orchestral_pokestir",
+        "route_119_remaster_zame",
+        "route_113_remix_pokeremixstudio"
+      ]
+    },
+    {
+      "id": "forest",
+      "biomes": [
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:dark_forest",
+        "minecraft:windswept_forest"
+      ],
+      "tracks": [
+        "forest1",
+        "eterna_forest_remix_glitchxcity",
+        "eterna_forest_jazz_insaneintherainmusic",
+        "eterna_forest_remix_bdsp_zame",
+        "viridian_forest_remix_glitchxcity",
+        "viridian_forest_epic_orchestral_luigigigas"
+      ]
+    },
+    {
+      "id": "savanna_desert",
+      "biomes": [
+        "#minecraft:is_savanna",
+        "minecraft:desert"
+      ],
+      "tracks": [
+        "gerudo_valley",
+        "relic_castle"
+      ]
+    },
+    {
+      "id": "badlands",
+      "biomes": [
+        "#minecraft:is_badlands"
+      ],
+      "tracks": [
+        "badlands1"
+      ]
+    },
+    {
+      "id": "nether",
+      "dimension": "minecraft:the_nether",
+      "tracks": [
+        "team_rocket_hideout_remix_glitchxcity",
+        "team_rocket_hideout_deep_house_gamechops",
+        "victory_road_remix_glitchxcity",
+        "victory_road_champion_metal_toxicxeternity"
+      ]
+    },
+    {
+      "id": "the_end",
+      "dimension": "minecraft:the_end",
+      "tracks": [
+        "battle_dialga_palkia_arrangement_zame",
+        "battle_at_spear_pillar_braxton_burks",
+        "cynthia_battle_2nd_remix_pokeremixstudio",
+        "champion_lance_red_symphonic_metal_falkkone",
+        "spear_pillar_remastered_zame",
+        "hall_of_fame_remastered_zame"
+      ]
+    },
+    {
+      "id": "mushroom_fields",
+      "biomes": [
+        "minecraft:mushroom_fields"
+      ],
+      "tracks": [
+        "twinleaf_town_lofi_glitchxcity",
+        "route_216_lo_fi_beat_mix_andreas_zoeller",
+        "canalave_city_lo_fi_beat_mix_andreas_zoeller"
+      ]
+    },
+    {
+      "id": "overworld_other",
+      "dimension": "minecraft:overworld",
+      "tracks": [
+        "twinleaf_town_lofi_glitchxcity",
+        "route_216_lo_fi_beat_mix_andreas_zoeller",
+        "canalave_city_lo_fi_beat_mix_andreas_zoeller"
+      ]
+    }
+  ]
+}
