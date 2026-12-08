@@ -20,9 +20,9 @@ Minecraft sign-in needs an Azure application that belongs to you.
    `https://login.microsoftonline.com/common/oauth2/nativeclient`. Save.
 4. The **Application (client) ID** from the Overview page goes in `app/assets/js/ipcconstants.js`
    (`AZURE_CLIENT_ID`); it is already set to the Tempus application. It is not a secret; no client secret is used.
-5. New applications must also be approved for the Minecraft services before sign-in works. Fill in Mojang's
-   form at https://aka.ms/mce-reviewappid with that client ID and wait for the approval email. Until then,
-   sign-in ends with an error from the Minecraft service.
+5. New applications must also be approved for the Minecraft services before sign-in works (Mojang's form at
+   https://aka.ms/mce-reviewappid). The Tempus application has been approved, so sign-in works; a different
+   client ID would need its own approval.
 
 `docs/MicrosoftAuth.md` (from Helios) shows the same steps with pictures.
 
@@ -57,6 +57,10 @@ npm run pack -- publish "What changed"
 ```
 
 Players get the update the next time they press Play, and only the files that changed are downloaded.
+
+Tempus UI is not on Modrinth and its repository is private, so its jar is bundled in the pack. To ship a new
+build, put the jar next to the pack folder and run `npm run pack -- tempusui`, then publish. It takes the newest
+`tempusui-*.jar` there and drops the older one from the pack.
 Run `npm run pack` with no command for the full list.
 
 ### Where a mod comes from
@@ -95,4 +99,5 @@ Raise `version` in `package.json` for each launcher release.
 - Tempus UI look (`app/assets/css/tempus.css`), Noto Sans, new logo and background.
 - The signed-in player's character on the home page (`showCharacter` in `app/assets/js/scripts/landing.js`).
 - Kept settings files (`app/assets/js/tempuskeep.js`).
+- The home page's server status asks `tempusmmo.kinetic.host:25584` directly (`TEMPUS_STATUS` in `landing.js`).
 - The pack tool (`tools/tempus-pack.js`), which replaces Nebula.

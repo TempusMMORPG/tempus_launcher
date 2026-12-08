@@ -25,7 +25,9 @@
  *   add curseforge <projectId> <fileId>    version is given)
  *   add github <owner/repo> <tag> <asset>
  *   add url <https://...jar>
- *   add bundled <path to jar>              copies the jar into bundled/mods
+ *   add bundled <path to jar>              copies the jar into bundled/mods (an older build of the same mod goes)
+ *   tempusui [folder]                      bundle the newest tempusui-*.jar found in a folder (default: the folder
+ *                                          the pack folder is in)
  *   remove <name>                          take a mod out (matches slug, file name or part of either)
  *   update [slug ...]                      move Modrinth mods to their newest version for this Minecraft version
  *   keep <path> / unkeep <path>            mark an overrides file as the player's own after first install
@@ -423,7 +425,17 @@ async function add(source, a, b, c){
         fs.mkdirSync(path.join(DIR, 'bundled', 'mods'), { recursive: true })
         fs.copyFileSync(a, path.join(DIR, target))
         entry = { source, file: target }
-        pack.mods = pack.mods.filter(m => !(m.source === 'bundled' && m.file === target))
+        // A newer build of a mod takes the place of the older one: same name up to the version number.
+        const base = file => path.basename(file).replace(/-\d.*$/, '').toLowerCase()
+        for(const old of pack.mods.filter(m => m.source === 'bundled' && m.file !== target && base(m.file) === base(target))){
+            try {
+                fs.unlinkSync(path.join(DIR, old.file))
+            } catch(_err) {
+                console.log(`  ${old.file} is no longer in the pack but could not be deleted; remove it by hand.`)
+            }
+            console.log(`  replaces ${old.file}`)
+        }
+        pack.mods = pack.mods.filter(m => !(m.source === 'bundled' && (m.file === target || base(m.file) === base(target))))
     } else {
         fail('add modrinth | curseforge | github | url | bundled ...')
     }
@@ -515,6 +527,14 @@ async function main(){
             return console.log(`Removed ${before - pack.mods.length} mod(s).`)
         }
         case 'update': return update(rest)
+        case 'tempusui': {
+            // The newest tempusui-*.jar in a folder (by default the one the pack folder sits in) becomes the pack's Tempus UI.
+            const folder = path.resolve(rest[0] || path.join(DIR, '..'))
+            const jars = fs.readdirSync(folder).filter(f => /^tempusui-\d.*\.jar$/i.test(f))
+                .map(f => ({ f, t: fs.statSync(path.join(folder, f)).mtimeMs })).sort((x, y) => y.t - x.t)
+            if(!jars.length) fail(`No tempusui-*.jar in ${folder}`)
+            return add('bundled', path.join(folder, jars[0].f))
+        }
         case 'keep': return setFile(rest[0] || fail('keep <path>'), c => ({ ...c, keep: true, revision: c.revision || 1 }))
         case 'unkeep': return setFile(rest[0] || fail('unkeep <path>'), c => ({ ...c, keep: false }))
         case 'flag': return setFile(rest[0] || fail('flag <path>'), c => ({ ...c, keep: true, revision: (c.revision || 1) + 1 }))

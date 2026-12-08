@@ -290,9 +290,12 @@ const refreshMojangStatuses = async function(){
     document.getElementById('mojang_status_icon').style.color = MojangRestAPI.statusToHex(status)
 }
 
+// The server the home page reports on. It is asked directly, so the answer does not wait on the pack manifest.
+const TEMPUS_STATUS = { hostname: 'tempusmmo.kinetic.host', port: 25584 }
+
 const refreshServerStatus = async (fade = false) => {
     loggerLanding.info('Refreshing Server Status')
-    const serv = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())
+    const serv = TEMPUS_STATUS
 
     let pLabel = Lang.queryJS('landing.serverStatus.server')
     let pVal = Lang.queryJS('landing.serverStatus.offline')
@@ -322,7 +325,8 @@ const refreshServerStatus = async (fade = false) => {
 }
 
 refreshMojangStatuses()
-// Server Status is refreshed in uibinder.js on distributionIndexDone.
+// Server Status is also refreshed in uibinder.js on distributionIndexDone.
+refreshServerStatus()
 
 // Refresh statuses every hour. The status page itself refreshes every day so...
 let mojangStatusListener = setInterval(() => refreshMojangStatuses(true), 60*60*1000)
@@ -1039,6 +1043,8 @@ async function loadNews(){
 
     const distroData = await DistroAPI.getDistribution()
     if(!distroData.rawDistribution.rss) {
+        // No news feed: the home page has no news button.
+        document.getElementById('newsButton').style.display = 'none'
         loggerLanding.debug('No RSS feed provided.')
         return null
     }
