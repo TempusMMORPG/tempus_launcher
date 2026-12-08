@@ -49,6 +49,10 @@ accountSelectConfirm = "Select"
 accountSelectCancel = "Cancel"
 
 [ejs.settings]
+journeyMapImportTitle = "Import JourneyMap data from Modrinth"
+journeyMapImportButton = "Choose Folder"
+journeyMapImportIdle = "Pick your Modrinth pack's folder"
+journeyMapImportDesc = "Copies the map you explored in a Modrinth install of the pack into Tempus Launcher. Your Modrinth install keeps its maps. Do this while the game is closed."
 navHeaderText = "Settings"
 navAccount = "Account"
 navMinecraft = "Minecraft"
@@ -217,6 +221,20 @@ joined = "Exploring the Realm!"
 
 [js.overlay]
 dismiss = "Dismiss"
+
+[js.settings.journeymap]
+dialogTitle = "Select your Modrinth pack's install folder"
+working = "Copying {done} of {total} files..."
+looking = "Looking for map data..."
+done = "Imported {copied} files ({size}). {kept} were already up to date."
+nothing = "Everything was already up to date."
+noMaps = "No JourneyMap data in that folder. Pick the pack's own folder (it has mods and journeymap inside)."
+several = "That folder holds several packs with maps ({names}). Pick one of them."
+sameFolder = "That is Tempus Launcher's own game folder."
+noServer = "Pick a server on the home page first."
+running = "Close the game before importing maps."
+failed = "Could not import: {error}"
+joinFirst = " If the map looks empty in game, join the server once and import again."
 
 [js.settings.fileSelectors]
 executables = "Executables"

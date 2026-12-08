@@ -94,6 +94,13 @@ and attaches them to a draft release; publish that release and installed launche
 
 Raise `version` in `package.json` for each launcher release.
 
+## Bringing maps over from Modrinth
+
+Settings > Minecraft > **Import JourneyMap data from Modrinth** asks for the player's Modrinth install of the
+pack and copies its JourneyMap maps for the server into Tempus Launcher's game folder
+(`app/assets/js/journeymapimport.js`). Nothing is removed from the Modrinth install, and where both have the
+same map tile the newer one is kept, so it is safe to run more than once.
+
 ## What is different from Helios
 
 - Tempus UI look (`app/assets/css/tempus.css`), Noto Sans, new logo and background.

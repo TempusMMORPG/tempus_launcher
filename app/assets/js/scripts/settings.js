@@ -1581,3 +1581,61 @@ async function prepareSettings(first = false) {
 
 // Prepare the settings UI on startup.
 //prepareSettings(true)
+
+/**
+ * Minecraft tab: import JourneyMap data from a Modrinth install of the pack.
+ */
+const JourneyMapImport = require('./assets/js/journeymapimport')
+const settingsJourneyMapButton = document.getElementById('settingsJourneyMapButton')
+const settingsJourneyMapStatus = document.getElementById('settingsJourneyMapStatus')
+let journeyMapImporting = false
+
+settingsJourneyMapButton.onclick = async () => {
+    if(journeyMapImporting) return
+    const say = (key, values) => { settingsJourneyMapStatus.value = Lang.queryJS('settings.journeymap.' + key, values) }
+    const serverId = ConfigManager.getSelectedServer()
+    if(serverId == null){
+        say('noServer')
+        return
+    }
+    if(typeof proc !== 'undefined' && proc != null && proc.exitCode == null && !proc.killed){
+        say('running')
+        return
+    }
+    const options = { title: Lang.queryJS('settings.journeymap.dialogTitle'), properties: ['openDirectory'] }
+    const profiles = JourneyMapImport.modrinthProfiles()
+    if(profiles != null) options.defaultPath = profiles
+    const res = await remote.dialog.showOpenDialog(remote.getCurrentWindow(), options)
+    if(res.canceled || res.filePaths.length === 0) return
+
+    journeyMapImporting = true
+    settingsJourneyMapButton.disabled = true
+    try {
+        say('looking')
+        const found = await JourneyMapImport.locate(res.filePaths[0])
+        if(found.mp == null){
+            if(found.several.length > 1) say('several', { names: found.several.join(', ') })
+            else say('noMaps')
+            return
+        }
+        const gameDir = path.join(ConfigManager.getInstanceDirectory(), serverId)
+        const result = await JourneyMapImport.importMaps(found.mp, gameDir, (done, total) => say('working', { done, total }))
+        if(result.worlds === 0){
+            say('noMaps')
+        } else {
+            const mb = result.bytes / 1048576
+            const size = mb >= 1 ? mb.toFixed(mb >= 100 ? 0 : 1) + ' MB' : Math.max(1, Math.round(result.bytes / 1024)) + ' KB'
+            settingsJourneyMapStatus.value = (result.copied === 0
+                ? Lang.queryJS('settings.journeymap.nothing')
+                : Lang.queryJS('settings.journeymap.done', { copied: result.copied, size, kept: result.kept }))
+                + (result.matched ? '' : Lang.queryJS('settings.journeymap.joinFirst'))
+        }
+    } catch(err) {
+        if(err != null && err.message === 'SAME_FOLDER') say('sameFolder')
+        else say('failed', { error: err != null && err.message ? err.message : String(err) })
+    } finally {
+        journeyMapImporting = false
+        settingsJourneyMapButton.disabled = false
+    }
+}
+
