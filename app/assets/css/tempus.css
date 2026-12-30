@@ -101,7 +101,10 @@ html, body { overflow: hidden; }
 
 /* account card */
 #landingContainer > #upper > #right { padding-top: 34px; box-sizing: border-box; }
+/* The name sits inside the card, which grows to the left so that the head stays above the icons. */
+#rightContainer { width: 76px; }
 #user_content {
+    align-self: flex-end;
     background: var(--t-panel);
     border: 4px solid var(--t-border);
     border-radius: var(--t-cut);
@@ -111,6 +114,10 @@ html, body { overflow: hidden; }
     align-items: center;
 }
 #user_text {
+    position: static !important;
+    margin-right: 14px;
+    min-width: 0 !important;
+    white-space: nowrap;
     color: var(--t-ink) !important;
     font-weight: 700;
     font-size: 15px !important;
@@ -120,8 +127,10 @@ html, body { overflow: hidden; }
     border: 3px solid var(--t-border) !important;
     box-shadow: none !important;
     background-color: var(--t-panel-sub) !important;
-    background-size: 150% !important;
-    background-position: center 12% !important;
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    image-rendering: pixelated;
+    flex: 0 0 auto;
     height: 54px !important;
     width: 54px !important;
     border-radius: 12px 3px 12px 3px !important;
