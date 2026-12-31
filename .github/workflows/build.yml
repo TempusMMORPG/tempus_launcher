@@ -3,7 +3,39 @@ name: Build
 on: push
 
 jobs:
+  # Makes a draft release for the version in package.json, so the builds below have somewhere to upload to.
+  # A version that is already published is left alone.
+  draft:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out Git repository
+        uses: actions/checkout@v6
+
+      - name: Draft the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          version="v$(node -p "require('./package.json').version")"
+          notes="release-notes/$version.md"
+          [ -f "$notes" ] || { mkdir -p release-notes; echo "Tempus Launcher $version" > "$notes"; }
+          state="$(gh release view "$version" --json isDraft --jq .isDraft 2>/dev/null || echo none)"
+          if [ "$state" = "none" ]; then
+            gh release create "$version" --draft --target "$GITHUB_SHA" --title "Tempus Launcher $version" --notes-file "$notes"
+          elif [ "$state" = "true" ]; then
+            gh release edit "$version" --draft --target "$GITHUB_SHA"
+          else
+            echo "$version is already published"
+          fi
+        shell: bash
+
   release:
+    needs: draft
+    if: ${{ !cancelled() && needs.draft.result != 'failure' }}
     runs-on: ${{ matrix.os }}
 
     permissions:
