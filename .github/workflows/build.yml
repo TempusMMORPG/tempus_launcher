@@ -1,6 +1,14 @@
 name: Build
 
-on: push
+# Branches only: publishing a release makes a tag, and that must not start another build.
+on:
+  push:
+    branches: ['**']
+
+# A newer push replaces a build that is still running, so two builds never upload to the same draft.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   # Makes a draft release for the version in package.json, so the builds below have somewhere to upload to.

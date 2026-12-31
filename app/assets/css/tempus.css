@@ -218,7 +218,7 @@ html, body { overflow: hidden; }
     color: var(--t-ink);
     text-shadow: none !important;
 }
-#welcomeImageSeal, #loginImageSeal { border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+#welcomeImageSeal, #loginImageSeal { background: none !important; border: none !important; box-shadow: none !important; border-radius: 0 !important; }
 #welcomeHeader, #loginSubheader, .loginOptionsMainContent h2, #loginOptionsContent h1 {
     font-family: 'Tempus', sans-serif !important;
     font-weight: 700 !important;
