@@ -37,6 +37,16 @@ webFrame.setVisualZoomLevelLimits(1, 1)
 
 // Initialize auto updates in production environments.
 let updateCheckListener
+let updateReadyToInstall = false
+
+function showInstallUpdateButton(){
+    settingsUpdateButtonStatus(Lang.queryJS('uicore.autoUpdate.installNowButton'), false, () => {
+        if(!isDev){
+            ipcRenderer.send('autoUpdateAction', 'installUpdateNow')
+        }
+    })
+}
+
 if(!isDev){
     ipcRenderer.on('autoUpdateNotification', (event, arg, info) => {
         switch(arg){
@@ -56,11 +66,8 @@ if(!isDev){
                 break
             case 'update-downloaded':
                 loggerAutoUpdater.info('Update ' + info.version + ' ready to be installed.')
-                settingsUpdateButtonStatus(Lang.queryJS('uicore.autoUpdate.installNowButton'), false, () => {
-                    if(!isDev){
-                        ipcRenderer.send('autoUpdateAction', 'installUpdateNow')
-                    }
-                })
+                updateReadyToInstall = true
+                showInstallUpdateButton()
                 showUpdateUI(info)
                 break
             case 'update-not-available':
@@ -74,6 +81,15 @@ if(!isDev){
                 ipcRenderer.send('autoUpdateAction', 'checkForUpdate')
                 break
             case 'realerror':
+                // Never leave the button stuck on "Checking" or "Downloading".
+                if(updateReadyToInstall){
+                    showInstallUpdateButton()
+                } else {
+                    settingsUpdateButtonStatus(Lang.queryJS('uicore.autoUpdate.checkFailedButton'), false, () => {
+                        settingsUpdateButtonStatus(Lang.queryJS('uicore.autoUpdate.checkingForUpdateButton'), true)
+                        ipcRenderer.send('autoUpdateAction', 'checkForUpdate')
+                    })
+                }
                 if(info != null && info.code != null){
                     if(info.code === 'ERR_UPDATER_INVALID_RELEASE_FEED'){
                         loggerAutoUpdater.info('No suitable releases found.')

@@ -20,11 +20,15 @@ jobs:
     permissions:
       contents: write
 
+    outputs:
+      version: ${{ steps.draft.outputs.version }}
+
     steps:
       - name: Check out Git repository
         uses: actions/checkout@v6
 
       - name: Draft the release
+        id: draft
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -33,9 +37,11 @@ jobs:
           [ -f "$notes" ] || { mkdir -p release-notes; echo "Tempus Launcher $version" > "$notes"; }
           state="$(gh release view "$version" --json isDraft --jq .isDraft 2>/dev/null || echo none)"
           if [ "$state" = "none" ]; then
-            gh release create "$version" --draft --target "$GITHUB_SHA" --title "Tempus Launcher $version" --notes-file "$notes"
+            gh release create "$version" --draft --target "$GITHUB_SHA" --title "DO NOT PUBLISH YET, still building: $version" --notes-file "$notes"
+            echo "version=$version" >> "$GITHUB_OUTPUT"
           elif [ "$state" = "true" ]; then
-            gh release edit "$version" --draft --target "$GITHUB_SHA"
+            gh release edit "$version" --draft --target "$GITHUB_SHA" --title "DO NOT PUBLISH YET, still building: $version"
+            echo "version=$version" >> "$GITHUB_OUTPUT"
           else
             echo "$version is already published"
           fi
@@ -75,4 +81,33 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run dist
+        shell: bash
+
+  # Gives the draft its real title once every file is attached. Until then the title says not to publish.
+  ready:
+    needs: [draft, release]
+    if: ${{ needs.draft.outputs.version != '' }}
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check the files and mark the draft ready
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.draft.outputs.version }}
+        run: |
+          number="${VERSION#v}"
+          files="$(gh release view "$VERSION" --json assets --jq '.assets[].name')"
+          missing=""
+          for file in latest.yml latest-mac.yml latest-linux.yml "Tempus-Launcher-setup-$number.exe" "Tempus-Launcher-setup-$number.exe.blockmap" "Tempus-Launcher-setup-$number-x64.dmg" "Tempus-Launcher-setup-$number-arm64.dmg" "Tempus-Launcher-setup-$number.AppImage"; do
+            grep -qxF "$file" <<< "$files" || missing="$missing $file"
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::$VERSION is missing:$missing"
+            exit 1
+          fi
+          gh release edit "$VERSION" --title "Tempus Launcher $VERSION"
         shell: bash
