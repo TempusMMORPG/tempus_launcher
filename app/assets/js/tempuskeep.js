@@ -13,6 +13,10 @@
  * Files the pack does not ship at all (JourneyMap's map data, screenshots, saves, resource packs the player
  * added) are never touched by the launcher in the first place.
  *
+ * Resource packs marked {"tempus": {"enablePack": true}} are switched on in the player's options.txt the first time
+ * they arrive, because a kept options.txt would otherwise never list them. That is done once per pack: a player who
+ * switches one off again keeps it off.
+ *
  * How: the checking is done by helios-core in a child process, which reads the manifest from the launcher's
  * folder. Before a check, a copy of the manifest without the kept files that should be left alone is written to
  * its own folder, and the check is pointed at that copy.
@@ -21,10 +25,41 @@ const fs   = require('fs-extra')
 const path = require('path')
 
 const STATE_FILE = '.tempus-kept.json'
+const PACKS_KEY = '#enabledPacks'
 
 function isKept(module){
     const raw = module.rawModule
     return raw.type === 'File' && raw.tempus != null && raw.tempus.keep === true
+}
+
+/**
+ * Switches resource packs on in options.txt, after the ones already there.
+ *
+ * @param {string} file The player's options.txt.
+ * @param {string[]} packs Pack file names in the resourcepacks folder.
+ * @returns {Promise<boolean>} Whether the packs are now listed.
+ */
+async function enablePacks(file, packs){
+    let text
+    try {
+        text = await fs.readFile(file, 'utf8')
+    } catch(_err) {
+        return false
+    }
+    const line = /^resourcePacks:(\[.*\])[ \t]*$/m
+    const found = line.exec(text.replace(/\r/g, ''))
+    if(found == null) return false
+    let list
+    try {
+        list = JSON.parse(found[1])
+    } catch(_err) {
+        return false
+    }
+    const add = packs.map(p => `file/${p}`).filter(p => !list.includes(p))
+    if(add.length > 0){
+        await fs.writeFile(file, text.replace(/^resourcePacks:.*?(\r?)$/m, (_all, cr) => `resourcePacks:${JSON.stringify([...list, ...add])}${cr}`))
+    }
+    return true
 }
 
 function walk(modules, fn){
@@ -55,9 +90,11 @@ exports.prepare = async function(distro, serverId, launcherDir, instanceDir, dev
 
     const leaveAlone = new Set()
     const kept = {}
+    const packs = []
     walk(server.modules, m => {
-        if(!isKept(m)) return
         const raw = m.rawModule
+        if(raw.type === 'File' && raw.tempus != null && raw.tempus.enablePack === true) packs.push(path.basename(raw.artifact.path))
+        if(!isKept(m)) return
         const revision = Number(raw.tempus.revision) || 0
         kept[raw.id] = revision
         const applied = state[raw.id]
@@ -86,7 +123,10 @@ exports.prepare = async function(distro, serverId, launcherDir, instanceDir, dev
         keptCount: leaveAlone.size,
         commit: async () => {
             await fs.ensureDir(path.dirname(statePath))
-            await fs.writeJson(statePath, kept)
+            const enabled = Array.isArray(state[PACKS_KEY]) ? state[PACKS_KEY] : []
+            const fresh = packs.filter(p => !enabled.includes(p))
+            if(fresh.length > 0 && await enablePacks(path.join(instanceDir, serverId, 'options.txt'), fresh)) enabled.push(...fresh)
+            await fs.writeJson(statePath, { ...kept, [PACKS_KEY]: enabled })
         }
     }
 }

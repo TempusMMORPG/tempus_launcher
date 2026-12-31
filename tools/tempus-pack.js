@@ -278,10 +278,13 @@ async function build(){
     }
 
     // links: files for the game folder that are downloaded from somewhere else (a resource pack or shader pack
-    // on Modrinth, say) instead of being kept in this repository: {path, url, size, md5}.
+    // on Modrinth, say) instead of being kept in this repository: {path, url, size, md5, enable}.
     for(const link of pack.links || []){
         const known = link.md5 && link.size ? { size: link.size, MD5: link.md5, url: link.url } : await artifact(link.url)
-        modules.push({ id: link.path, name: link.path, type: 'File', artifact: { ...known, path: link.path } })
+        const module = { id: link.path, name: link.path, type: 'File', artifact: { ...known, path: link.path } }
+        // "enable": a resource pack the launcher switches on once for players who already have their own options.txt.
+        if(link.enable) module.tempus = { enablePack: true }
+        modules.push(module)
     }
 
     // overrides/: every file there goes into the game folder. Settings marked "keep" are the player's after the first install.

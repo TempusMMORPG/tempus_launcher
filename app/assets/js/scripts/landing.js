@@ -13,7 +13,6 @@ const {
     validateLocalFile
 }                             = require('helios-core/common')
 const {
-    FullRepair,
     DistributionIndexProcessor,
     MojangIndexProcessor,
     downloadFile
@@ -554,7 +553,8 @@ async function dlAsync(login = true) {
         return
     }
 
-    const fullRepairModule = new FullRepair(
+    // Tempus: the same check, but files that passed before are not read again (see tempusreceiver.js).
+    const fullRepairModule = new (require('./assets/js/tempusrepair'))(
         ConfigManager.getCommonDirectory(),
         ConfigManager.getInstanceDirectory(),
         keepPlan.directory,
